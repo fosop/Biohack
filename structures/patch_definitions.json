@@ -1,0 +1,25 @@
+{
+  "numbering": "author",
+  "patches": {
+    "SITE-1": {
+      "chain": "A",
+      "residues": [271, 272, 274, 275],
+      "source": "docs/target_selection.md"
+    },
+    "SITE-3": {
+      "chain": "A",
+      "residues": [339, 387, 391],
+      "source": "docs/target_selection.md"
+    },
+    "A5-EPITOPE": {
+      "chain": "A",
+      "residues": [78, 82, 83, 84, 85, 86, 93, 94, 95, 96, 97, 98, 100, 101, 102, 135, 136, 137, 138, 139, 141, 232, 234, 235],
+      "source": "docs/target_selection.md"
+    },
+    "SCAN-K233": {
+      "chain": "A",
+      "residues": [102, 229, 230, 231, 232, 233, 234, 235],
+      "source": "docs/surface_scan.md"
+    }
+  }
+}
