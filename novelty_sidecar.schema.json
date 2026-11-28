@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Novelty sidecar candidate evidence manifest",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["design_id", "source_method", "sequence"],
+    "properties": {
+      "design_id": {"type": "string", "minLength": 1},
+      "source_method": {"enum": ["BindCraft", "RFdiffusion", "BoltzGen", "PepMimic/interface-derived"]},
+      "sequence": {"type": "string", "pattern": "^[ACDEFGHIKLMNPQRSTVWYacdefghiklmnpqrstvwy]+$"},
+      "unstructured_na_flag": {"type": "boolean", "default": false},
+      "notes": {"type": "string"},
+      "known_binder": {"$ref": "#/$defs/sequenceEvidence"},
+      "natural": {"$ref": "#/$defs/sequenceEvidence"},
+      "foldseek": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["foldseek_best_tm_score", "foldseek_coverage", "foldseek_evalue", "foldseek_best_hit_id", "foldseek_pdb_database_name", "foldseek_pdb_database_version", "foldseek_search_date"],
+        "properties": {
+          "foldseek_best_tm_score": {"type": "number", "minimum": 0, "maximum": 1},
+          "foldseek_coverage": {"type": "number", "minimum": 0, "maximum": 100},
+          "foldseek_evalue": {"type": "number", "minimum": 0},
+          "foldseek_best_hit_id": {"type": "string", "minLength": 1},
+          "foldseek_pdb_database_name": {"type": "string", "minLength": 1},
+          "foldseek_pdb_database_version": {"type": "string", "minLength": 1},
+          "foldseek_search_date": {"type": "string", "format": "date"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sequenceEvidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["max_global_identity", "max_local_identity", "query_coverage", "aligned_length", "database_name", "database_version", "search_date"],
+      "properties": {
+        "max_global_identity": {"type": "number", "minimum": 0, "maximum": 100},
+        "max_local_identity": {"type": "number", "minimum": 0, "maximum": 100},
+        "query_coverage": {"type": "number", "minimum": 0, "maximum": 100},
+        "aligned_length": {"type": "integer", "minimum": 0},
+        "evalue": {"anyOf": [{"type": "number", "minimum": 0}, {"const": "NA"}]},
+        "bitscore": {"anyOf": [{"type": "number", "minimum": 0}, {"const": "NA"}]},
+        "database_name": {"type": "string", "minLength": 1},
+        "database_version": {"type": "string", "minLength": 1},
+        "search_date": {"type": "string", "format": "date"}
+      }
+    }
+  }
+}

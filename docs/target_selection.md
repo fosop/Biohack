@@ -7,6 +7,8 @@ changed. Generated from RCSB-deposited mmCIF files by the `analyze_stage_*.py` /
 Author numbering is used throughout unless stated. **UniProt P08668 number = author number + 648.**
 
 > **Structural-state correction — Tudor @adaptyv, 28 Nov 2026:** neither deposited structure is genuine pre-fusion Gc. 5LJY is an scFv-A5-bound **extended intermediate with domain III displaced**, not a true pre-fusion structure; 5LJZ is the **W115H post-fusion trimer** crystallised at pH 6.5. The validation assay uses His-tagged Gc ectodomain 649–1105 without Gn, produced in HEK293 and measured at pH 7.4. Tudor reports a clean HPLC-SEC readout and an expected monomer, but its conformation remains experimentally uncharacterised. Tudor considers 5LJY the closer assay model and domain-level epitopes present in both structures the safer choice. Full provenance: `docs/assay_and_structure_guidance.md`.
+>
+> **Novelty correction — Tudor's Q2 answer, 28 Nov 2026 [Tudor]:** there is no novelty gate. Previously bound epitopes are acceptable, so A5 is allowed in principle and is not disqualified by crowdedness; this does not authorise a new A5 campaign. Interface scaffolding/PepMimic is permitted and is not self-penalising. Pure de novo is a judge-interest preference, not a requirement or evidence of better binding. Any earlier contrary interpretation is retracted. Sequence/structure novelty is reported separately from patch geometry, refold confidence, and binding evidence. See `docs/novelty_guidance.md`. No payload changed as a result.
 
 ---
 

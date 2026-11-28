@@ -1,0 +1,25 @@
+{
+  "evidence": "[Local]",
+  "polled_at_utc": "2026-11-28T20:23:23.349679+00:00",
+  "method": "Sequential read-only Tamarind MCP getJobs exact-name requests followed by listJobFiles for each child",
+  "parent_job": "hantaan-gc-site1-scout",
+  "submission_action": "none; SITE-1 was not resubmitted",
+  "download_action": "none; all children remain Running, so outputs are treated as partial and were not retrieved or parsed",
+  "parent_payload_lineage": {
+    "read_only_request": "getJobs(jobName=hantaan-gc-site1-scout, includeSequences=true)",
+    "returned_Settings": "bindcraft",
+    "actual_submitted_normalised_payload": "UNRESOLVED: the response did not contain a payload to preserve; the current local JSON was not used as a substitute"
+  },
+  "children": [
+    {"jobName": "hantaan-gc-site1-scout-0", "JobStatus": "Running", "Created": "2026-11-28 18:50:29", "Started": "2026-11-28 18:51:07", "terminal": false, "actual_runtime": null, "stop_reason": null, "final_design_stats_present": true, "archive_downloaded": false},
+    {"jobName": "hantaan-gc-site1-scout-1", "JobStatus": "Running", "Created": "2026-11-28 18:50:29", "Started": "2026-11-28 18:50:45", "terminal": false, "actual_runtime": null, "stop_reason": null, "final_design_stats_present": true, "archive_downloaded": false},
+    {"jobName": "hantaan-gc-site1-scout-2", "JobStatus": "Running", "Created": "2026-11-28 18:50:29", "Started": "2026-11-28 18:50:47", "terminal": false, "actual_runtime": null, "stop_reason": null, "final_design_stats_present": true, "archive_downloaded": false},
+    {"jobName": "hantaan-gc-site1-scout-3", "JobStatus": "Running", "Created": "2026-11-28 18:50:29", "Started": "2026-11-28 18:50:47", "terminal": false, "actual_runtime": null, "stop_reason": null, "final_design_stats_present": true, "archive_downloaded": false},
+    {"jobName": "hantaan-gc-site1-scout-4", "JobStatus": "Running", "Created": "2026-11-28 18:50:29", "Started": "2026-11-28 18:51:07", "terminal": false, "actual_runtime": null, "stop_reason": null, "final_design_stats_present": true, "archive_downloaded": false},
+    {"jobName": "hantaan-gc-site1-scout-5", "JobStatus": "Running", "Created": "2026-11-28 18:50:29", "Started": "2026-11-28 18:52:04", "terminal": false, "actual_runtime": null, "stop_reason": null, "final_design_stats_present": true, "archive_downloaded": false},
+    {"jobName": "hantaan-gc-site1-scout-6", "JobStatus": "Running", "Created": "2026-11-28 18:50:29", "Started": "2026-11-28 18:51:03", "terminal": false, "actual_runtime": null, "stop_reason": null, "final_design_stats_present": true, "archive_downloaded": false},
+    {"jobName": "hantaan-gc-site1-scout-7", "JobStatus": "Running", "Created": "2026-11-28 18:50:29", "Started": "2026-11-28 18:51:03", "terminal": false, "actual_runtime": null, "stop_reason": null, "final_design_stats_present": true, "archive_downloaded": false},
+    {"jobName": "hantaan-gc-site1-scout-8", "JobStatus": "Running", "Created": "2026-11-28 18:50:29", "Started": "2026-11-28 18:50:45", "terminal": false, "actual_runtime": null, "stop_reason": null, "final_design_stats_present": true, "archive_downloaded": false},
+    {"jobName": "hantaan-gc-site1-scout-9", "JobStatus": "Running", "Created": "2026-11-28 18:50:29", "Started": "2026-11-28 18:54:24", "terminal": false, "actual_runtime": null, "stop_reason": null, "final_design_stats_present": true, "archive_downloaded": false}
+  ]
+}

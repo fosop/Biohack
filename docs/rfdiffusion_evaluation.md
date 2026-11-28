@@ -29,6 +29,47 @@ Missing patch residues remain in the denominator. They are listed in `missing_re
 
 The CSV also records the exact patch and contacted residues, minimum patch-to-binder distance, interface-residue counts, binder length, chain IDs, input path, and SHA-256 of the input PDB.
 
+## Independent physics-geometric interface metrics
+
+These columns are computed independently from atomic geometry. They are not learned-model confidence values and are **never blended with ipSAE, ipTM, pLDDT, or each other into a composite score**. Keep their interpretation separate from Chai-1/Boltz confidence metrics.
+
+### Cutoffs
+
+- Patch contacts and terminal-tag geometry retain the existing inclusive **4.5 A** `--contact-cutoff` default.
+- New `n_interface_residues_*` columns use a separate inclusive **5.0 A** `--interface-cutoff` default, recorded as `interface_cutoff_A`. The earlier claim that the file already used 5 A for patch contacts was incorrect; the two cutoffs are deliberately distinct so existing `patch_fraction` results remain comparable.
+- Interface counts use any heavy atom on a CA-bearing polymer residue. `n_interface_residues_binder` and `n_interface_residues_target` count the two sides independently.
+
+### Buried surface area
+
+Shrake–Rupley uses a **1.40 A probe and 960 points per atom**, matching `analyze_surface_scan.py`. Binder-only, target-only, and complex models contain the same CA-bearing polymer residues, with other chains, waters, heteroatoms, and non-polymer residues excluded.
+
+```text
+dsasa_binder_side_A2 = SASA(binder alone) - SASA(binder in complex)
+dsasa_target_side_A2 = SASA(target alone) - SASA(target in complex)
+dsasa_total_A2       = SASA(binder alone) + SASA(target alone) - SASA(complex)
+                     = dsasa_binder_side_A2 + dsasa_target_side_A2
+```
+
+`dsasa_total_A2` is the **total buried area across both partners, not a per-side average**. Values are not energies and are not clamped to produce a preferred sign.
+
+### Binder surface hydrophobicity
+
+```text
+frac_hydrophobic_sasa = exposed SASA from A/I/L/M/F/W/V/Y on the isolated binder / total exposed SASA of the isolated binder
+```
+
+This is a fraction from 0 to 1, not a percentage. Unknown/non-standard polymer residues contribute to total area but are not assigned to the AILMFWVY numerator.
+
+### Interface hydrogen bonds and audit CSV
+
+A passing pair has donor–acceptor heavy-atom distance **< 3.5 A** and D–H···A angle **> 120 degrees**. Donors are N atoms except proline backbone N, plus the hydroxyl oxygens OG/OG1/OH. Acceptors are O atoms and histidine ND1/NE2. Only target–binder cross-chain pairs count.
+
+If an explicit hydrogen is present, the angle uses its coordinates and is labelled `explicit_H`. Otherwise the scorer infers a 1 A hydrogen direction from the donor's covalent heavy-atom neighbours and labels it `inferred_H`. Inferred positions are geometric surrogates, not protonation assignments or energy-minimised hydrogen models; multi-hydrogen donors have no unique inferred geometry. Treat these counts as auditable geometric evidence, not Rosetta energies or experimental bond measurements.
+
+Every accepted atom pair is written in long format with design/path/hash, chain and residue identifiers, atom names, distance, angle, and `angle_method`. `n_interface_hbonds` equals the number of rows for that design. A zero count still produces the audit CSV header.
+
+By default, `--output scores.csv` also creates `scores_hbonds.csv`. Use `--hbond-output` to override the path. If the main table goes to stdout, the default audit file is `hbond_pairs.csv`.
+
 ## Run after Yige supplies the PDBs
 
 From the repository root:
@@ -58,7 +99,7 @@ python -m unittest -v test_score_patch_contacts.py
 python -m py_compile score_patch_contacts.py test_score_patch_contacts.py
 ```
 
-The synthetic-PDB tests cover contact cutoffs, unknown binder residue names, missing target residues, denominator behavior, chain validation, recursive discovery, CSV schema, and the repository patch lists.
+The 14 synthetic-PDB tests cover contact cutoffs, unknown binder residue names, missing target residues, denominator behavior, chain validation, recursive discovery, CSV schema, repository patch lists, SASA closure and hydrophobic fractions, the independent 5 A interface, positive/negative inferred-H geometry, and the long-format H-bond audit. A separate full-atom 5LJY chain-A/scFv-H integration check and a CLI output/audit-file smoke test also pass.
 
 ## Assay construct and orientation check
 
@@ -87,6 +128,8 @@ These measurements describe the input PDB, not the actual appended tag conformat
 ## What this does not establish
 
 `patch_fraction` is geometric coverage, not affinity, specificity, epitope engagement, expression, or binding. A contact can be physically implausible or energetically unfavorable. The score does not evaluate sequence quality, side-chain packing, backbone clashes, model confidence, or refold success.
+
+Buried area, hydrophobic area fraction, interface counts, and geometric H-bonds are likewise descriptors rather than free energies, affinity predictions, or independent binding evidence. Larger buried area or more inferred H-bonds is not automatically better, and no threshold or weighted combination is supplied here.
 
 Chai-1 confidence metrics must come from the Chai-1 outputs themselves. Recomputing contacts on a predicted complex is not an independent validation of that model, and agreement between backbone and refold contact fractions is not independent experimental evidence. Shared target coordinates and correlated model biases remain in both measurements.
 

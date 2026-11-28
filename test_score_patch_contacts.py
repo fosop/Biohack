@@ -9,6 +9,7 @@ from score_patch_contacts import (
     discover_pdb_files,
     load_patches,
     score_file,
+    write_hbonds,
     write_scores,
 )
 
@@ -17,6 +18,13 @@ def atom_line(serial, chain, residue_number, x, residue_name="ALA"):
     return (
         f"ATOM  {serial:5d}  CA  {residue_name:3s} {chain}{residue_number:4d}    "
         f"{x:8.3f}{0.0:8.3f}{0.0:8.3f}  1.00 20.00           C\n"
+    )
+
+
+def named_atom_line(serial, chain, residue_number, atom_name, element, x, residue_name="ALA"):
+    return (
+        f"ATOM  {serial:5d} {atom_name:^4s} {residue_name:3s} {chain}{residue_number:4d}    "
+        f"{x:8.3f}{0.0:8.3f}{0.0:8.3f}  1.00 20.00          {element:>2s}\n"
     )
 
 
@@ -52,6 +60,21 @@ class PatchContactTests(unittest.TestCase):
             binder_chain="B",
             contact_cutoff=cutoff,
         )
+
+    def write_hbond_pdb(self, acceptor_x):
+        path = self.root / f"hbond_{acceptor_x}.pdb"
+        binder_ca_x = acceptor_x + 1.4 if acceptor_x > 0 else acceptor_x - 1.4
+        lines = [
+            "MODEL        1\n",
+            named_atom_line(1, "A", 271, "CA", "C", -1.4),
+            named_atom_line(2, "A", 271, "N", "N", 0.0),
+            named_atom_line(3, "B", 1, "O", "O", acceptor_x, "UNK"),
+            named_atom_line(4, "B", 1, "CA", "C", binder_ca_x, "UNK"),
+            "ENDMDL\n",
+            "END\n",
+        ]
+        path.write_text("".join(lines), encoding="utf-8")
+        return path
 
     def test_contact_fraction_and_interface_at_default_cutoff(self):
         row = self.score()[0]
@@ -142,6 +165,82 @@ class PatchContactTests(unittest.TestCase):
         parsed = list(csv.DictReader(io.StringIO(handle.getvalue())))
         self.assertEqual(list(parsed[0]), OUTPUT_COLUMNS)
         self.assertEqual(len(parsed), 2)
+
+    def test_physics_metrics_use_independent_five_angstrom_interface(self):
+        records = []
+        row = score_file(
+            self.pdb,
+            numbering="author",
+            patches=self.patches,
+            target_chain_override=None,
+            binder_chain="B",
+            contact_cutoff=4.5,
+            interface_cutoff=5.0,
+            hbond_records=records,
+        )[0]
+        self.assertEqual(row["n_interface_residues_binder"], "2")
+        self.assertEqual(row["n_interface_residues_target"], "2")
+        self.assertEqual(row["interface_cutoff_A"], "5")
+        self.assertEqual(row["interface_binder_residues"], "1")
+        self.assertEqual(row["interface_target_residues"], "1")
+        self.assertEqual(row["n_interface_hbonds"], "0")
+        self.assertEqual(row["frac_hydrophobic_sasa"], "0.000000")
+        total = float(row["dsasa_total_A2"])
+        buried = float(row["dsasa_binder_side_A2"]) + float(row["dsasa_target_side_A2"])
+        self.assertAlmostEqual(total, buried, places=4)
+        self.assertGreater(total, 0.0)
+        self.assertEqual(records, [])
+
+    def test_inferred_hydrogen_bond_and_long_format_audit(self):
+        records = []
+        row = score_file(
+            self.write_hbond_pdb(3.2),
+            numbering="author",
+            patches={"TEST": {"chain": "A", "residues": [271], "source": "fixture"}},
+            target_chain_override=None,
+            binder_chain="B",
+            contact_cutoff=4.5,
+            interface_cutoff=5.0,
+            hbond_records=records,
+        )[0]
+        self.assertEqual(row["n_interface_hbonds"], "1")
+        self.assertEqual(len(records), 1)
+        pair = records[0]
+        self.assertEqual(pair["donor_chain"], "A")
+        self.assertEqual(pair["donor_residue"], "271")
+        self.assertEqual(pair["donor_atom"], "N")
+        self.assertEqual(pair["acceptor_chain"], "B")
+        self.assertEqual(pair["acceptor_residue"], "1")
+        self.assertEqual(pair["acceptor_atom"], "O")
+        self.assertEqual(pair["distance_A"], "3.2000")
+        self.assertEqual(pair["angle_deg"], "180.00")
+        self.assertEqual(pair["angle_method"], "inferred_H")
+        handle = io.StringIO()
+        write_hbonds(records, handle)
+        parsed = list(csv.DictReader(io.StringIO(handle.getvalue())))
+        self.assertEqual(len(parsed), 1)
+        self.assertEqual(parsed[0]["design"], "hbond_3.2")
+        self.assertEqual(parsed[0]["angle_method"], "inferred_H")
+
+    def test_hydrophobic_sasa_fraction_can_be_one(self):
+        self.pdb.write_text(self.pdb.read_text(encoding="utf-8").replace("UNK", "ALA"), encoding="utf-8")
+        row = self.score()[0]
+        self.assertEqual(row["frac_hydrophobic_sasa"], "1.000000")
+
+    def test_inferred_hydrogen_bond_rejects_bad_angle(self):
+        records = []
+        row = score_file(
+            self.write_hbond_pdb(-3.2),
+            numbering="author",
+            patches={"TEST": {"chain": "A", "residues": [271], "source": "fixture"}},
+            target_chain_override=None,
+            binder_chain="B",
+            contact_cutoff=4.5,
+            interface_cutoff=5.0,
+            hbond_records=records,
+        )[0]
+        self.assertEqual(row["n_interface_hbonds"], "0")
+        self.assertEqual(records, [])
 
     def test_repository_patch_definitions(self):
         numbering, patches = load_patches(Path("structures/patch_definitions.json"))
