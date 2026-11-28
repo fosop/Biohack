@@ -1,0 +1,79 @@
+{
+ "271": {
+  "site": "SITE-1",
+  "auth": 271,
+  "uniprot": 919,
+  "ljy_name": "ALA",
+  "ljy_rsa": 64.52475953319917,
+  "ljy_rsa_with_ab": 64.52475953319917,
+  "ljz_name": "ALA",
+  "ljz_rsa": 69.92629785709168,
+  "ljz_rsa_trimer": 64.49755269139423
+ },
+ "272": {
+  "site": "SITE-1",
+  "auth": 272,
+  "uniprot": 920,
+  "ljy_name": "THR",
+  "ljy_rsa": 39.9607023847276,
+  "ljy_rsa_with_ab": 39.9607023847276,
+  "ljz_name": "THR",
+  "ljz_rsa": 36.994250477396506,
+  "ljz_rsa_trimer": 11.308811166708098
+ },
+ "274": {
+  "site": "SITE-1",
+  "auth": 274,
+  "uniprot": 922,
+  "ljy_name": "ASP",
+  "ljy_rsa": 76.79227422729471,
+  "ljy_rsa_with_ab": 76.79227422729471,
+  "ljz_name": "ASP",
+  "ljz_rsa": 78.20893175598395,
+  "ljz_rsa_trimer": 15.38256155012325
+ },
+ "275": {
+  "site": "SITE-1",
+  "auth": 275,
+  "uniprot": 923,
+  "ljy_name": "SER",
+  "ljy_rsa": 59.75686302697631,
+  "ljy_rsa_with_ab": 59.75686302697631,
+  "ljz_name": "SER",
+  "ljz_rsa": 53.49205603682022,
+  "ljz_rsa_trimer": 16.520585189620906
+ },
+ "339": {
+  "site": "SITE-3",
+  "auth": 339,
+  "uniprot": 987,
+  "ljy_name": "VAL",
+  "ljy_rsa": 73.50407351895034,
+  "ljy_rsa_with_ab": 73.50407351895034,
+  "ljz_name": "VAL",
+  "ljz_rsa": 73.89458642530153,
+  "ljz_rsa_trimer": 32.937703184218705
+ },
+ "387": {
+  "site": "SITE-3",
+  "auth": 387,
+  "uniprot": 1035,
+  "ljy_name": "LYS",
+  "ljy_rsa": 53.51817622622373,
+  "ljy_rsa_with_ab": 53.51817622622373,
+  "ljz_name": "LYS",
+  "ljz_rsa": 28.776634279321478,
+  "ljz_rsa_trimer": 14.754619133299203
+ },
+ "391": {
+  "site": "SITE-3",
+  "auth": 391,
+  "uniprot": 1039,
+  "ljy_name": "SER",
+  "ljy_rsa": 52.804417142883594,
+  "ljy_rsa_with_ab": 52.804417142883594,
+  "ljz_name": "SER",
+  "ljz_rsa": 49.205856191432865,
+  "ljz_rsa_trimer": 49.289988380501654
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "jobName": "hantaan-gc-site3-scout",
+  "type": "bindcraft",
+  "settings": {
+    "mode": "default",
+    "pdbFile": "target_5ljy_chainA.pdb",
+    "chains": [
+      "A"
+    ],
+    "hotspotResidues": {
+      "A": "339,387,391"
+    },
+    "numDesigns": 10,
+    "binderLengthRange": "70,120",
+    "bindomeOptimizations": false,
+    "omitAAs": "C",
+    "trajectoryOnly": false,
+    "betasheetAdvancedSettings": false,
+    "mpnnAdvancedSettings": true,
+    "flexibleAdvancedSettings": false,
+    "hardtargetAdvancedSettings": false,
+    "filterType": "default",
+    "maxRunTime": 4,
+    "claude_inference_optimization": "off"
+  }
+}
