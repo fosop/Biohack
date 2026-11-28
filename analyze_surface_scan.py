@@ -313,6 +313,10 @@ def make_report(rows, survivors, funnel, total_centers, central_failed, trimer_w
         "intermediate with domain III displaced, not genuine pre-fusion; 5LJZ is the W115H post-fusion "
         "trimer. The pH 7.4 Gc-only assay conformation remains open. See `docs/assay_and_structure_guidance.md`.",
         "",
+        "Assay clarification: the target His-tag is C-terminal, but the binder is immobilized and soluble "
+        "Gc is flowed as the analyte, so no Gc face is sensor-blocked. Avoiding C-terminal Gc epitopes "
+        "remains separate Adaptyv guidance; this scan does not apply a new C-terminal filter or change any scores.",
+        "",
         "## Result",
         "",
     ]

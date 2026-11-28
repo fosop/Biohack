@@ -60,6 +60,30 @@ python -m py_compile score_patch_contacts.py test_score_patch_contacts.py
 
 The synthetic-PDB tests cover contact cutoffs, unknown binder residue names, missing target residues, denominator behavior, chain validation, recursive discovery, CSV schema, and the repository patch lists.
 
+## Assay construct and orientation check
+
+Submit binder sequences **without tags**. Adaptyv normally appends a C-terminal split-GFP11/Twin-Strep construct for expression quantification, purification, and BLI/SPR capture; the exact sequence and N-terminal-placement option are recorded in `docs/assay_and_structure_guidance.md` and `SUBMISSION_CHECKLIST.md`.
+
+The Gc target has a C-terminal His-tag but is **not immobilized**. The tagged binder is immobilized and soluble Gc is flowed as the analyte, so the sensor does not block a Gc face. Separately, Adaptyv guidance says to avoid C-terminal Gc epitopes. `score_patch_contacts.py` does not model either tag or apply a C-terminal-epitope filter; keep that team review explicit rather than treating the geometric score as an assay-compatibility verdict.
+
+The default append is **64 aa**, not 63 aa, and is not cleaved. A 12-aa peptide therefore becomes a 76-aa construct that is 84.21% tag by residue count. Predictions on a free peptide are insufficient validation of that chimera, but are not automatically useless. Split-GFP fluorescence reports expression through complementation; it does not independently establish solubility, folding, or binding-face accessibility.
+
+### Terminal-tag geometry columns
+
+The scorer identifies interface binder residues using the same recorded contact cutoff, then reports:
+
+| Column | Meaning |
+|---|---|
+| `cterm_interface_min_CA_distance_A` | Minimum CA-CA distance from the C-terminal binder residue to any interface binder residue |
+| `nterm_interface_min_CA_distance_A` | Corresponding N-terminal measurement for orientation comparison |
+| `cterm_interface_sequence_distance` | Minimum sequence-position separation between the C-terminus and an interface residue; positions are ordinal within the parsed binder chain, not author residue numbers |
+| `cterminal_residue_in_interface` | `TRUE` when the C-terminal residue itself contacts Gc |
+| `terminal_tag_review` | `DIRECT_C_TERMINAL_CONTACT`, `MEASURE_ONLY`, or `NO_INTERFACE_MEASURED` when no interface exists at the selected cutoff |
+
+A direct terminal contact is an objective steric-risk flag. It is not proof of occlusion or an automatic rejection: the GGGS linkers are flexible and the tag and sensor geometries are unknown. There is deliberately no universal distance cutoff. Use the continuous metrics and N/C-terminal comparison to request N-terminal placement or remodel the tagged construct where appropriate. Empty distances and `NO_INTERFACE_MEASURED` must not be interpreted as a safe result.
+
+These measurements describe the input PDB, not the actual appended tag conformation. To add the fields to a BindCraft table, join the geometry CSV back to `parse_results.py` output by a verified design identifier; `parse_results.py` itself has no coordinates and cannot calculate them.
+
 ## What this does not establish
 
 `patch_fraction` is geometric coverage, not affinity, specificity, epitope engagement, expression, or binding. A contact can be physically implausible or energetically unfavorable. The score does not evaluate sequence quality, side-chain packing, backbone clashes, model confidence, or refold success.

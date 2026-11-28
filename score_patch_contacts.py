@@ -32,6 +32,11 @@ OUTPUT_COLUMNS = [
     "interface_target_residues",
     "interface_binder_residues",
     "binder_residues",
+    "cterm_interface_min_CA_distance_A",
+    "nterm_interface_min_CA_distance_A",
+    "cterm_interface_sequence_distance",
+    "cterminal_residue_in_interface",
+    "terminal_tag_review",
 ]
 
 
@@ -101,6 +106,47 @@ def format_numbers(numbers: Iterable[int]) -> str:
     return ";".join(str(number) for number in sorted(numbers))
 
 
+def terminal_geometry(binder: Mapping[int, object], interface_binder: set[int]) -> dict[str, str]:
+    ordered_numbers = list(binder)
+    nterm_number = ordered_numbers[0]
+    cterm_number = ordered_numbers[-1]
+
+    def ca_distance(terminal_number: int) -> float:
+        if not interface_binder:
+            return float("inf")
+        terminal_coord = binder[terminal_number]["CA"].coord
+        return min(
+            float(np.linalg.norm(terminal_coord - binder[number]["CA"].coord))
+            for number in interface_binder
+        )
+
+    def sequence_distance(terminal_number: int) -> str:
+        if not interface_binder:
+            return ""
+        terminal_index = ordered_numbers.index(terminal_number)
+        return str(min(
+            abs(ordered_numbers.index(number) - terminal_index)
+            for number in interface_binder
+        ))
+
+    cterm_distance = ca_distance(cterm_number)
+    nterm_distance = ca_distance(nterm_number)
+    cterm_in_interface = cterm_number in interface_binder
+    if not interface_binder:
+        review = "NO_INTERFACE_MEASURED"
+    elif cterm_in_interface:
+        review = "DIRECT_C_TERMINAL_CONTACT"
+    else:
+        review = "MEASURE_ONLY"
+    return {
+        "cterm_interface_min_CA_distance_A": f"{cterm_distance:.4f}" if np.isfinite(cterm_distance) else "",
+        "nterm_interface_min_CA_distance_A": f"{nterm_distance:.4f}" if np.isfinite(nterm_distance) else "",
+        "cterm_interface_sequence_distance": sequence_distance(cterm_number),
+        "cterminal_residue_in_interface": "TRUE" if cterm_in_interface else "FALSE",
+        "terminal_tag_review": review,
+    }
+
+
 def score_file(
     path: Path,
     *,
@@ -167,6 +213,7 @@ def score_file(
             "interface_target_residues": str(len(interface_target)),
             "interface_binder_residues": str(len(interface_binder)),
             "binder_residues": str(len(binder)),
+            **terminal_geometry(binder, interface_binder),
         })
     return rows
 

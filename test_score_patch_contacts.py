@@ -63,6 +63,11 @@ class PatchContactTests(unittest.TestCase):
         self.assertEqual(row["interface_target_residues"], "1")
         self.assertEqual(row["interface_binder_residues"], "1")
         self.assertEqual(row["binder_residues"], "2")
+        self.assertEqual(row["cterm_interface_min_CA_distance_A"], "10.6000")
+        self.assertEqual(row["nterm_interface_min_CA_distance_A"], "0.0000")
+        self.assertEqual(row["cterm_interface_sequence_distance"], "1")
+        self.assertEqual(row["cterminal_residue_in_interface"], "FALSE")
+        self.assertEqual(row["terminal_tag_review"], "MEASURE_ONLY")
         self.assertEqual(len(row["input_sha256"]), 64)
 
     def test_cutoff_change_is_explicit(self):
@@ -72,6 +77,20 @@ class PatchContactTests(unittest.TestCase):
         self.assertEqual(row["contact_cutoff_A"], "5")
         self.assertEqual(row["interface_target_residues"], "2")
         self.assertEqual(row["interface_binder_residues"], "2")
+        self.assertEqual(row["cterm_interface_min_CA_distance_A"], "0.0000")
+        self.assertEqual(row["nterm_interface_min_CA_distance_A"], "0.0000")
+        self.assertEqual(row["cterm_interface_sequence_distance"], "0")
+        self.assertEqual(row["cterminal_residue_in_interface"], "TRUE")
+        self.assertEqual(row["terminal_tag_review"], "DIRECT_C_TERMINAL_CONTACT")
+
+    def test_no_interface_has_empty_distances_and_objective_flag(self):
+        row = self.score(cutoff=0.1)[0]
+        self.assertEqual(row["interface_binder_residues"], "0")
+        self.assertEqual(row["cterm_interface_min_CA_distance_A"], "")
+        self.assertEqual(row["nterm_interface_min_CA_distance_A"], "")
+        self.assertEqual(row["cterm_interface_sequence_distance"], "")
+        self.assertEqual(row["cterminal_residue_in_interface"], "FALSE")
+        self.assertEqual(row["terminal_tag_review"], "NO_INTERFACE_MEASURED")
 
     def test_exact_cutoff_is_inclusive(self):
         self.pdb.write_text(self.pdb.read_text(encoding="utf-8").replace("  14.600", "  14.500"), encoding="utf-8")

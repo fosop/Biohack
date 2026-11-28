@@ -23,10 +23,31 @@ The brief was wrong to describe both deposited structures as post-fusion.
 
 The brief's cell-free expression requirement concerns production of the submitted binders; HEK293 refers here to production of the Gc target used for validation.
 
+## Assay orientation and tag constructs
+
+Additional Adaptyv guidance quoted by the user clarifies that the target His-tag is at the **C-terminus**, but the Gc target is **not immobilized**. The binder/design is immobilized and soluble Gc target is flowed over it. Therefore no face of Gc is blocked by the sensor surface. Separately, the guidance says it is still prudent to avoid epitopes at the Gc C-terminus; this is a design caution, not evidence of sensor occlusion and not a new computational filter applied here.
+
+The official [Adaptyv Construct & Tag Design documentation](https://docs.adaptyvbio.com/wiki/technologies/construct-tag-design) states:
+
+- Binders are submitted as **bare sequences without tags**.
+- By default Adaptyv appends this **64-residue construct** to the **binder C-terminus** through flexible GGGS linkers:
+
+```text
+GGGSGGGSRDHMVLHEYVNAAGITGGGSGGGSGGSAWSHPQFEKGGGSGGGSGGSAWSHPQFEK
+```
+
+- `RDHMVLHEYVNAAGIT` is **split-GFP11**, used for expression quantification.
+- The tandem Strep-tag II copies form the **Twin-Strep-tag**, used for purification and immobilization on a Strep-Tactin BLI/SPR surface.
+- The Twin-Strep-tagged binder is the immobilized ligand; Gc is delivered in solution as the analyte for association/dissociation kinetics.
+- Tags are not cleaved. C-terminal placement is the default, but N-terminal placement can be requested at submission when the binder C-terminus is functionally important.
+
+The target C-terminal His-tag and the binder C-terminal split-GFP11/Twin-Strep construct are distinct and must not be conflated.
+
 ## Consequences for the analysis and pitch
 
 1. **5LJY is the closer model for this assay**, according to Tudor, because the assay uses a Gc-only ectodomain near neutral pH. This is not a claim that 5LJY is genuine pre-fusion or that its conformation is identical to the assay construct.
 2. **Domain-level epitopes present in both structures are the safer choice**, according to Tudor. The team must still make the epitope and campaign decision.
 3. Comparisons between 5LJY and 5LJZ remain useful as cross-conformational geometric checks, but must not be described as comparisons with a genuine pre-fusion state.
-4. The pitch must state **which epitopes were designed against**, disclose conformational uncertainty, and avoid claiming experimental knowledge of the assay construct's conformation.
-5. Existing RSA, RMSD, distance, and patch-contact calculations are unchanged. Only their biological interpretation and wording are corrected here.
+4. The pitch must state **which epitopes were designed against**, disclose conformational uncertainty, avoid claiming experimental knowledge of the assay construct's conformation, and address the guidance to avoid C-terminal epitopes.
+5. The assay-orientation clarification removes the hypothesis that the target His-tag or sensor surface sterically blocks a Gc face. It does not remove the separate C-terminal-epitope caution.
+6. Existing RSA, RMSD, distance, and patch-contact calculations are unchanged. Only their biological interpretation and wording are corrected here.

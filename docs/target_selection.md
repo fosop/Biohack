@@ -340,6 +340,12 @@ conformation is uncharacterised. The rationale is therefore assay similarity, **
 5LJY is genuine pre-fusion. 5LJZ remains a useful W115H post-fusion-trimer comparison, not a direct
 model of the expected assay state.
 
+The target His-tag is **C-terminal**, but Gc is not immobilized in the assay. The binder is immobilized
+through its Adaptyv-supplied tag and soluble Gc is flowed as the analyte, so no Gc face is blocked by
+the sensor. The separate guidance to avoid C-terminal Gc epitopes remains relevant to the team's
+scientific review. Binder tag details and assay orientation are recorded in
+`docs/assay_and_structure_guidance.md`.
+
 **Epitope selection remains with Tudor and the team.** Tudor advises that domain-level epitopes
 present in both structures are the safer choice. The existing geometric observations, without a
 campaign ranking, are:
@@ -365,7 +371,7 @@ chain and residue ranges, gap lists, the 648 offset and its verification, the W1
 RMSD and all displacement figures, the trimer-interface distances, the single Asn280 sequon, and
 the modelled sugar inventory and linkages.
 
-**Tudor @adaptyv's direct guidance, recorded in `docs/assay_and_structure_guidance.md`:** the corrected structural-state interpretation, the Serris et al. 2020 extended-intermediate reinterpretation, the HEK293/His-tagged/no-Gn assay construct, pH 7.4 solution measurement, clean HPLC-SEC report, expected monomer, and the advice to prefer domain-level epitopes present in both structures. These statements are attributed to Tudor; the literature and SEC data were not independently reproduced here.
+**Tudor @adaptyv's direct guidance and subsequent Adaptyv clarifications, recorded in `docs/assay_and_structure_guidance.md`:** the corrected structural-state interpretation, the Serris et al. 2020 extended-intermediate reinterpretation, the HEK293/His-tagged/no-Gn assay construct, pH 7.4 solution measurement, clean HPLC-SEC report, expected monomer, C-terminal target His-tag, binder-immobilized/target-in-solution assay orientation, and the advice to prefer domain-level epitopes present in both structures while avoiding C-terminal epitopes. The literature and SEC data were not independently reproduced here. The exact binder tag sequence and immobilization mechanism come from Adaptyv's official Construct & Tag Design documentation.
 
 **My analysis choices, which are defensible but not unique:** the 4.5 Å contact cutoff (yours);
 Shrake–Rupley with a 1.4 Å probe and 960 points; Tien et al. 2013 *theoretical* max-ASA
