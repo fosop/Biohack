@@ -1,0 +1,1 @@
+design_id,design,input_path,input_sha256,target_chain,binder_chain,interface_cutoff_A,donor_chain,donor_residue,donor_resname,donor_atom,acceptor_chain,acceptor_residue,acceptor_resname,acceptor_atom,distance_A,angle_deg,angle_method

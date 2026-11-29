@@ -1,0 +1,20 @@
+{
+  "label": "partial_probe_2026-11-28",
+  "evidence": "[Local]",
+  "retrieved_at_utc": "2026-11-28T20:35:49.060217+00:00",
+  "jobName": "hantaan-gc-site1-scout-0",
+  "jobStatus_at_probe": "Running",
+  "source_s3_path": "hantaan-gc-site1-scout-0/66671344-163e-4066-9323-518ebfe26e7f/final_design_stats.csv",
+  "source_file": "final_design_stats.csv",
+  "source_size_bytes": 3890,
+  "source_sha256": "4e28a7939a9ea2e6a97706e85261249d6b40bfc3f374e1bb9a5fe5a1bfa05666",
+  "source_column_count": 232,
+  "source_data_rows": 0,
+  "all_parse_results_metric_aliases_present": true,
+  "parse_command": "python parse_results.py results/partial_probe_2026-11-28 --site SITE-1 --output results/partial_probe_2026-11-28/parsed.csv",
+  "parse_exit_code": 0,
+  "parser_output": "parsed.csv",
+  "parser_output_rows_including_header": 1,
+  "parser_output_header_valid": true,
+  "interpretation": "Partial schema and empty-file probe only. No design rows or candidate sequences were obtained. Row-level metric/site/sequence parsing remains unverified until a real design row exists. This is not a final result and must not be used for ranking, binding, affinity, novelty, or campaign claims."
+}

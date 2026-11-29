@@ -1,0 +1,165 @@
+{
+  "configuration": {
+    "binder_chain": null,
+    "contact_cutoff": 4.5,
+    "cterminal_tag": "GGGSGGGSRDHMVLHEYVNAAGITGGGSGGGSGGSAWSHPQFEKGGGSGGGSGGSAWSHPQFEK",
+    "db_name": "PDB",
+    "db_version": "250101",
+    "interface_cutoff": 5.0,
+    "patch_name": "SITE-1",
+    "short_peptide_threshold": 30,
+    "synthetic_data": true,
+    "target_chain": "A"
+  },
+  "database": {
+    "cache_hit": true,
+    "database_artifact": "pdb100",
+    "database_cache_directory": "/foldseek/databases/PDB/250101",
+    "database_essential_files": {
+      "database": {
+        "sha256": "fdcd08940cdf515b3806d8fb118fafd447954b65568f2ac51e102a58a4873a19",
+        "size_bytes": 73509797
+      },
+      "database.dbtype": {
+        "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+        "size_bytes": 4
+      },
+      "database.index": {
+        "sha256": "4cd9906f83f6967e93b2a94af6f0007a84aedda034f6e08488741e0db17dc30b",
+        "size_bytes": 6408827
+      },
+      "database_ca": {
+        "sha256": "84042d15219607ed76430d1bf8abc6db3be69f9b1c9dde4ce69f88aa4e506262",
+        "size_bytes": 459762391
+      },
+      "database_ca.dbtype": {
+        "sha256": "8fc6cb4a9816d75621652de783118eee13112cda196e61d1bde0460f29b26e3e",
+        "size_bytes": 4
+      }
+    },
+    "database_installed_at_utc": "2026-11-28T21:07:33.637199+00:00",
+    "database_metadata_checked_at_utc": "2026-11-28T21:08:40.164516+00:00",
+    "database_name": "PDB",
+    "database_path": "/foldseek/databases/PDB/250101/database",
+    "database_prepare_wall_seconds": 0.6223584289999999,
+    "database_ready": true,
+    "database_release_date": "2025-01-01",
+    "database_release_date_precision": "day (PDB_DATE, YYMMDD)",
+    "database_upstream_archive_md5": "aefd75e0a5d6acbe8a2b7791b53eb479",
+    "database_upstream_foldseek_commit": "1815f0d76d7b5807e63b13f9d446dcef43c1f3b1",
+    "database_upstream_version_raw": "aefd75e0a5d6acbe8a2b7791b53eb479  pdb100.tar.gz\n250101\tPDB_DATE\n1815f0d76d7b5807e63b13f9d446dcef43c1f3b1\tFOLDSEEK_COMMIT",
+    "database_version": "250101",
+    "database_version_metadata_last_modified": "Fri, 19 Dec 2025 12:47:09 GMT",
+    "database_version_url": "https://foldseek.steineggerlab.workers.dev/pdb100.version",
+    "foldseek_binary_download_url": "https://github.com/steineggerlab/foldseek/releases/download/10-941cd33/foldseek-linux-avx2.tar.gz",
+    "foldseek_binary_release": "10-941cd33",
+    "foldseek_binary_version_observed": "941cd33ff0771cd2e3f144e3293e22a2b87e9fda"
+  },
+  "empty_input": false,
+  "errors": [],
+  "foldseek_protocol": {
+    "best_hit_rule": "Maximum query-normalized TM-score (qTM), then alignment TM, lower E-value, higher bits, then lexical target ID for ties",
+    "chain_rule": "Use the sole non-target CA-bearing polymer chain, or an explicit override; never infer among ambiguous protein chains",
+    "command": "foldseek easy-search query target output tmp",
+    "coverage_rule": "100 * (qend - qstart + 1) / qlen",
+    "format_mode": 0,
+    "format_output": [
+      "query",
+      "target",
+      "qlen",
+      "tlen",
+      "qstart",
+      "qend",
+      "alnlen",
+      "evalue",
+      "bits",
+      "qtmscore",
+      "ttmscore",
+      "alntmscore"
+    ],
+    "other_search_parameters": "Foldseek 10-941cd33 defaults; no thresholds were changed",
+    "tag_rule": "Remove only an exact configured C-terminal sequence suffix",
+    "threads": 2
+  },
+  "input": {
+    "discovered_pdb_count": 2,
+    "empty_input": false,
+    "input_dir": "C:\\Users\\Don\\AppData\\Local\\Temp\\site1_synthetic_inputs_4n1rlzpn",
+    "input_dir_exists": true
+  },
+  "input_manifest_sha256": "b97a05bcd48b409ce12b727102de5bb2ff27b7e7eb2dd0a3d1098eb57d77c3bf",
+  "interpretation_limits": [
+    "Interface descriptors describe the supplied model coordinates; they do not measure affinity, kinetics, expression, solubility, or experimental binding.",
+    "Inferred hydrogen-bond geometry is not experimental validation.",
+    "Foldseek measures structural similarity to entries in the pinned database; no hit is not proof of novelty, disorder, or absence of a fold.",
+    "Foldseek metrics are null for bare binders shorter than 30 residues and are not imputed.",
+    "DIRECT_C_TERMINAL_CONTACT is a model-geometry review flag, not proof of assay-tag occlusion.",
+    "No composite score or design ranking is produced."
+  ],
+  "scale": {
+    "design_worker_memory_mb": 8192,
+    "foldseek_db_not_ready_count": 0,
+    "foldseek_error_count": 0,
+    "foldseek_no_hits_count": 1,
+    "foldseek_not_run_geometry_error_count": 0,
+    "foldseek_ok_count": 0,
+    "foldseek_short_peptide_na_count": 1,
+    "geometry_error_count": 0,
+    "geometry_ok_count": 2,
+    "hbond_record_count": 0,
+    "input_count": 2,
+    "inputs_processed": 2,
+    "map_error": null,
+    "max_design_containers": 16,
+    "nonempty_input_count": 2
+  },
+  "schema_version": "1.0",
+  "scientific_question": "What SITE-1 interface geometry is observed in each modelled binder--Hantaan Gc complex, and what is the best Foldseek structural match to its bare, binder-only chain?",
+  "software": {
+    "foldseek_download_url": "https://github.com/steineggerlab/foldseek/releases/download/10-941cd33/foldseek-linux-avx2.tar.gz",
+    "foldseek_release": "10-941cd33",
+    "packages": {
+      "biopython": "1.85",
+      "numpy": "2.2.6",
+      "pandas": "2.2.3"
+    },
+    "patch_definitions_sha256": "50e2dca949db08f22e9e4d6a7334f82d94479fedea0d273aba80f902bbb94d7d",
+    "python": "3.11.12",
+    "score_patch_contacts_sha256": "766427b1e35d676ceddb571aece59b56a308b3f5567f2b183a3589e401e335cc"
+  },
+  "status": "PROCESSED",
+  "synthetic_data": true,
+  "telemetry": {
+    "aggregation_wall_seconds": 0.8386656959999996,
+    "database_wait_wall_seconds": 4.749885451,
+    "design_map_wall_seconds": 18.353317246,
+    "finished_at_utc": "2026-11-28T21:11:26.828172+00:00",
+    "per_design": [
+      {
+        "design_id": "synthetic_short",
+        "design_wall_seconds": 0.34874185299999994,
+        "error": null,
+        "extraction_wall_seconds": 0.006598204999999968,
+        "foldseek_status": "SHORT_PEPTIDE_NA",
+        "foldseek_wall_seconds": 0.0,
+        "geometry_wall_seconds": 0.2933626490000001,
+        "started_at_utc": "2026-11-28T21:11:11.766391+00:00",
+        "status": "OK"
+      },
+      {
+        "design_id": "synthetic_standard_tagged",
+        "design_wall_seconds": 13.733201939,
+        "error": null,
+        "extraction_wall_seconds": 0.030897944999999982,
+        "foldseek_status": "NO_HITS",
+        "foldseek_wall_seconds": 12.020251158,
+        "geometry_wall_seconds": 1.2726959880000002,
+        "started_at_utc": "2026-11-28T21:11:12.180435+00:00",
+        "status": "OK"
+      }
+    ],
+    "pipeline_wall_seconds": 23.952927889999998,
+    "started_at_utc": "2026-11-28T21:11:02.875246+00:00",
+    "timing_scope": "time.perf_counter measured inside the remote run_evaluation Modal function; includes database wait/preparation, design map, and aggregation; excludes local file reading and result download"
+  }
+}

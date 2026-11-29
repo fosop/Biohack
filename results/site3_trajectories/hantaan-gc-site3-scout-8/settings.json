@@ -1,0 +1,40 @@
+{
+    "mode": "default",
+    "pdbFile": "aborahdon@gmail.com/target_5ljy_chainA.pdb",
+    "chains": [
+        "A"
+    ],
+    "hotspotResidues": {
+        "A": "339,387,391"
+    },
+    "numDesigns": 1,
+    "binderLengthRange": "70,120",
+    "bindomeOptimizations": false,
+    "omitAAs": "C",
+    "trajectoryOnly": false,
+    "betasheetAdvancedSettings": false,
+    "mpnnAdvancedSettings": true,
+    "flexibleAdvancedSettings": false,
+    "hardtargetAdvancedSettings": false,
+    "filterType": "default",
+    "maxRunTime": 4,
+    "claude_inference_optimization": "off",
+    "_binderLengthMin": 70,
+    "_binderLengthMax": 120,
+    "_pdbFile_residueCount": 374,
+    "binderLength": 100,
+    "rosetta": false,
+    "pLDDT": 0.8,
+    "pTM": 0.55,
+    "ipTM": 0.5,
+    "i_pAE": 0.35,
+    "Surface_Hydrophobicity": 0.35,
+    "n_InterfaceResidues": 7,
+    "n_InterfaceHbonds": 3,
+    "Hotspot_RMSD": 6,
+    "Binder_pLDDT": 0.8,
+    "Binder_RMSD": 3.5,
+    "submit_method": "api",
+    "batch": "hantaan-gc-site3-scout",
+    "type": "bindcraft"
+}

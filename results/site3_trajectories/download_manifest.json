@@ -1,0 +1,575 @@
+{
+  "created_at_utc": "2026-11-29T00:57:30.872629+00:00",
+  "files": [
+    {
+      "bytes": 306124,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-0/Trajectory/Clashing/hantaan-gc-site3-scout-0_l103_s639431.pdb",
+      "sha256": "82b4ddd9d6003a14bb253e801ef0b290caae3ce58542a0ca5b4e369966a623ed"
+    },
+    {
+      "bytes": 308635,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-0/Trajectory/Clashing/hantaan-gc-site3-scout-0_l104_s540567.pdb",
+      "sha256": "7eec9f2e6cd55ebbe38571ab32bf8baadd991443ac74d41e14df7f246dae6ea9"
+    },
+    {
+      "bytes": 282472,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-0/Trajectory/Clashing/hantaan-gc-site3-scout-0_l70_s759543.pdb",
+      "sha256": "340d52b67d3246417e5bf86357baa7a601e91a120376e2e01bdabb0c1bbe5427"
+    },
+    {
+      "bytes": 384,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-0/bindcraft_run_summary.json",
+      "sha256": "868bbbfde0925ee0dcfec7fb2acd85ed78ae9cecabe70144e13a1f1cad363a9e"
+    },
+    {
+      "bytes": 1118,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-0/failure_csv.csv",
+      "sha256": "e8bcd1bc1d3d7d77d12cf16804bfe7a5fa123c386695bf52a8e3227868a60ee7"
+    },
+    {
+      "bytes": 3890,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-0/final_design_stats.csv",
+      "sha256": "6e8023f7a6ddf70128ef37615baa59177e4e1a44376f5f2aeb16760ea9d2710e"
+    },
+    {
+      "bytes": 3885,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-0/mpnn_design_stats.csv",
+      "sha256": "bfbbb80517b06f3db6ad890aab4e6f608e45979a4dfaa873ac6f5901afb2afb4"
+    },
+    {
+      "bytes": 1035,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-0/settings.json",
+      "sha256": "2d5f56c841aa32efa7d9667213cb7f7405ee6c9a13573b300441a62ac89ba75d"
+    },
+    {
+      "bytes": 2529,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-0/trajectory_stats.csv",
+      "sha256": "2d394f059a93c628ab0b8a0039120813cd3187dfd5777488546fba0882ce7341"
+    },
+    {
+      "bytes": 305476,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-1/Trajectory/Clashing/hantaan-gc-site3-scout-1_l102_s69880.pdb",
+      "sha256": "33c3093fa21a7946b706c2dc63518b64eb471b4e026a90a0ebce8b4f68480315"
+    },
+    {
+      "bytes": 304018,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-1/Trajectory/Clashing/hantaan-gc-site3-scout-1_l103_s590752.pdb",
+      "sha256": "82a561ef0505614ea0418fa63b968888c497225c0377c1867a7cd32eb2e7faf1"
+    },
+    {
+      "bytes": 291706,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-1/Trajectory/Clashing/hantaan-gc-site3-scout-1_l83_s964393.pdb",
+      "sha256": "7d09874199d3bbb53e369e908107f1dfaed01cfdc0ddc6af2e3f0a58097770d0"
+    },
+    {
+      "bytes": 300778,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-1/Trajectory/Clashing/hantaan-gc-site3-scout-1_l95_s712409.pdb",
+      "sha256": "2a7689255788e5638364e4a59a080a549bae8338414f3b27b38fe90dbf28f99f"
+    },
+    {
+      "bytes": 305314,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-1/Trajectory/Clashing/hantaan-gc-site3-scout-1_l97_s941471.pdb",
+      "sha256": "9d86ed67f8210de42c7b6621300d63e7f728ac318227e7b18b749a08be79e063"
+    },
+    {
+      "bytes": 303046,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-1/Trajectory/Clashing/hantaan-gc-site3-scout-1_l98_s175314.pdb",
+      "sha256": "cac1a49601cca05c46efb0dcba15145a7f4e46ee4e472b85160a3188b0589e5f"
+    },
+    {
+      "bytes": 384,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-1/bindcraft_run_summary.json",
+      "sha256": "868bbbfde0925ee0dcfec7fb2acd85ed78ae9cecabe70144e13a1f1cad363a9e"
+    },
+    {
+      "bytes": 1118,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-1/failure_csv.csv",
+      "sha256": "ed74b97f63a87036b6c8718c1345fd6705132354745c2bf69b3b404d22b398fb"
+    },
+    {
+      "bytes": 3890,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-1/final_design_stats.csv",
+      "sha256": "6e8023f7a6ddf70128ef37615baa59177e4e1a44376f5f2aeb16760ea9d2710e"
+    },
+    {
+      "bytes": 3885,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-1/mpnn_design_stats.csv",
+      "sha256": "bfbbb80517b06f3db6ad890aab4e6f608e45979a4dfaa873ac6f5901afb2afb4"
+    },
+    {
+      "bytes": 1035,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-1/settings.json",
+      "sha256": "2d5f56c841aa32efa7d9667213cb7f7405ee6c9a13573b300441a62ac89ba75d"
+    },
+    {
+      "bytes": 1936,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-1/trajectory_stats.csv",
+      "sha256": "f13a5bd50050e9fae6a1f0c1c71e7489be8c6aac5d9c6b1c3ea43f65dcaddfa2"
+    },
+    {
+      "bytes": 306529,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-2/Trajectory/Clashing/hantaan-gc-site3-scout-2_l101_s814226.pdb",
+      "sha256": "4782a87c5726771e37ab9ae40d55bab07fc739d65eda8edec3275f06e93e6308"
+    },
+    {
+      "bytes": 309688,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-2/Trajectory/Clashing/hantaan-gc-site3-scout-2_l108_s798877.pdb",
+      "sha256": "1084ed53bbc36fb6313af345c2364a3d1897f959ed512214da391e57eaf08bd2"
+    },
+    {
+      "bytes": 312118,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-2/Trajectory/Clashing/hantaan-gc-site3-scout-2_l113_s43899.pdb",
+      "sha256": "ce12277b99dd0c61973d896c76bfd443967cc4c3b1e1ceed037a801e61301dd7"
+    },
+    {
+      "bytes": 292597,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-2/Trajectory/Clashing/hantaan-gc-site3-scout-2_l81_s637757.pdb",
+      "sha256": "888749f2bfcec95c0fbe587ad49d439682b599996a98407531ef19b16eebb34c"
+    },
+    {
+      "bytes": 305638,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-2/Trajectory/Clashing/hantaan-gc-site3-scout-2_l98_s642109.pdb",
+      "sha256": "f371787c085d0f934d9e8eb38dbd1121c78563c86e248a25007ba481a8f71df1"
+    },
+    {
+      "bytes": 303532,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-2/Trajectory/Clashing/hantaan-gc-site3-scout-2_l99_s483621.pdb",
+      "sha256": "25a59dedddb272ce6797a81185ea28f8dcb24ebb8f9fe62530ed94695646b4c2"
+    },
+    {
+      "bytes": 384,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-2/bindcraft_run_summary.json",
+      "sha256": "868bbbfde0925ee0dcfec7fb2acd85ed78ae9cecabe70144e13a1f1cad363a9e"
+    },
+    {
+      "bytes": 1115,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-2/failure_csv.csv",
+      "sha256": "7f149b4eb794d14a467dde71b90a626fbca6eefdd6c355f5cba3352a061e9821"
+    },
+    {
+      "bytes": 3890,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-2/final_design_stats.csv",
+      "sha256": "6e8023f7a6ddf70128ef37615baa59177e4e1a44376f5f2aeb16760ea9d2710e"
+    },
+    {
+      "bytes": 3885,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-2/mpnn_design_stats.csv",
+      "sha256": "bfbbb80517b06f3db6ad890aab4e6f608e45979a4dfaa873ac6f5901afb2afb4"
+    },
+    {
+      "bytes": 1035,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-2/settings.json",
+      "sha256": "2d5f56c841aa32efa7d9667213cb7f7405ee6c9a13573b300441a62ac89ba75d"
+    },
+    {
+      "bytes": 592,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-2/trajectory_stats.csv",
+      "sha256": "d4e8aa4a27c94e4b1fecf0a432f3b82f7e307b235f466fe9c57308c39bcf122d"
+    },
+    {
+      "bytes": 293002,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-3/Trajectory/Clashing/hantaan-gc-site3-scout-3_l80_s723467.pdb",
+      "sha256": "d21c6c107071245cf0ef6e817cb8d67b3f91b812da519aa3313776d24dc2a5c1"
+    },
+    {
+      "bytes": 384,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-3/bindcraft_run_summary.json",
+      "sha256": "868bbbfde0925ee0dcfec7fb2acd85ed78ae9cecabe70144e13a1f1cad363a9e"
+    },
+    {
+      "bytes": 1117,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-3/failure_csv.csv",
+      "sha256": "e35e59c1e8dc079303da687f0971081f4e3a618db495553ea9ec24df1492318c"
+    },
+    {
+      "bytes": 3890,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-3/final_design_stats.csv",
+      "sha256": "6e8023f7a6ddf70128ef37615baa59177e4e1a44376f5f2aeb16760ea9d2710e"
+    },
+    {
+      "bytes": 3885,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-3/mpnn_design_stats.csv",
+      "sha256": "bfbbb80517b06f3db6ad890aab4e6f608e45979a4dfaa873ac6f5901afb2afb4"
+    },
+    {
+      "bytes": 1035,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-3/settings.json",
+      "sha256": "2d5f56c841aa32efa7d9667213cb7f7405ee6c9a13573b300441a62ac89ba75d"
+    },
+    {
+      "bytes": 1989,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-3/trajectory_stats.csv",
+      "sha256": "5710fdf6cf054eacc15356ba7d8c1742fc0d751ac144ebfa8c0ed657ce5bdb92"
+    },
+    {
+      "bytes": 308068,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-4/Trajectory/Clashing/hantaan-gc-site3-scout-4_l108_s561080.pdb",
+      "sha256": "1a6e62c2f072f813cad965f5660aef0ef8ab7a7dda9b5c8b1ea66a12e4c2591d"
+    },
+    {
+      "bytes": 310984,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-4/Trajectory/Clashing/hantaan-gc-site3-scout-4_l110_s822906.pdb",
+      "sha256": "0c091b19ca41697a4cbbf1151e9b906aa34fa754d42a24e1a901e06968316bbb"
+    },
+    {
+      "bytes": 384,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-4/bindcraft_run_summary.json",
+      "sha256": "868bbbfde0925ee0dcfec7fb2acd85ed78ae9cecabe70144e13a1f1cad363a9e"
+    },
+    {
+      "bytes": 1117,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-4/failure_csv.csv",
+      "sha256": "e431a8e2ed9812cd636ad5618e3463dd7bed7596b961299e2792cde666d5b5e1"
+    },
+    {
+      "bytes": 3890,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-4/final_design_stats.csv",
+      "sha256": "6e8023f7a6ddf70128ef37615baa59177e4e1a44376f5f2aeb16760ea9d2710e"
+    },
+    {
+      "bytes": 3885,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-4/mpnn_design_stats.csv",
+      "sha256": "bfbbb80517b06f3db6ad890aab4e6f608e45979a4dfaa873ac6f5901afb2afb4"
+    },
+    {
+      "bytes": 1035,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-4/settings.json",
+      "sha256": "2d5f56c841aa32efa7d9667213cb7f7405ee6c9a13573b300441a62ac89ba75d"
+    },
+    {
+      "bytes": 1952,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-4/trajectory_stats.csv",
+      "sha256": "6d4ac81a88ea0a8e152e54875a7a9dc46a23adc82268b672cddb66dbbe2f4318"
+    },
+    {
+      "bytes": 313414,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-5/Trajectory/Clashing/hantaan-gc-site3-scout-5_l112_s429644.pdb",
+      "sha256": "a8cd318000c5102a9dd2ac30b67473e65bb1bf80bb25421c8bfda0ce195151e8"
+    },
+    {
+      "bytes": 316492,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-5/Trajectory/Clashing/hantaan-gc-site3-scout-5_l116_s646460.pdb",
+      "sha256": "2e2b963383a9b06e5762afc6e3e8f1b505b769e852be9072dc92ec06c18da3cb"
+    },
+    {
+      "bytes": 285226,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-5/Trajectory/Clashing/hantaan-gc-site3-scout-5_l71_s860000.pdb",
+      "sha256": "e589cb62c7e40f872b8247c2bd3cbf9d84b4a592a6d7b1a31d929f95063a4a36"
+    },
+    {
+      "bytes": 285145,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-5/Trajectory/Clashing/hantaan-gc-site3-scout-5_l72_s264295.pdb",
+      "sha256": "85204ac01dc1944912ed8d231f42040404305e942a949e56c0884f8ee5130d39"
+    },
+    {
+      "bytes": 287656,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-5/Trajectory/Clashing/hantaan-gc-site3-scout-5_l79_s488078.pdb",
+      "sha256": "6a78156f888334a9344ec9a47d5e12138540175d2670ca34dc672ef49407e785"
+    },
+    {
+      "bytes": 294136,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-5/Trajectory/Clashing/hantaan-gc-site3-scout-5_l86_s327966.pdb",
+      "sha256": "e0aefdcd57c11eb062f2d4e35fcb34e7ab07a78ccf1b8c450aed3530ca3b8081"
+    },
+    {
+      "bytes": 384,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-5/bindcraft_run_summary.json",
+      "sha256": "868bbbfde0925ee0dcfec7fb2acd85ed78ae9cecabe70144e13a1f1cad363a9e"
+    },
+    {
+      "bytes": 1117,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-5/failure_csv.csv",
+      "sha256": "e0a8cb3fef8064df0187a74db52b0838abe8d81e15bb5ac100a3c19761c4036c"
+    },
+    {
+      "bytes": 3890,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-5/final_design_stats.csv",
+      "sha256": "6e8023f7a6ddf70128ef37615baa59177e4e1a44376f5f2aeb16760ea9d2710e"
+    },
+    {
+      "bytes": 3885,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-5/mpnn_design_stats.csv",
+      "sha256": "bfbbb80517b06f3db6ad890aab4e6f608e45979a4dfaa873ac6f5901afb2afb4"
+    },
+    {
+      "bytes": 1035,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-5/settings.json",
+      "sha256": "2d5f56c841aa32efa7d9667213cb7f7405ee6c9a13573b300441a62ac89ba75d"
+    },
+    {
+      "bytes": 1282,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-5/trajectory_stats.csv",
+      "sha256": "61f81c30fbe0713f66fd9e30a4816f417a948873b3699e11a9548f48a2e3aea5"
+    },
+    {
+      "bytes": 315358,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-6/Trajectory/Clashing/hantaan-gc-site3-scout-6_l115_s161201.pdb",
+      "sha256": "3677375ac56351a970918ee7089b1a6ab85777a5d3048e0f55673b9e88a9f500"
+    },
+    {
+      "bytes": 295675,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-6/Trajectory/Clashing/hantaan-gc-site3-scout-6_l88_s886655.pdb",
+      "sha256": "b82df0e6a07f8b733fa76d4b83ffb88863b71aee5f941ea21220ecb57235428b"
+    },
+    {
+      "bytes": 384,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-6/bindcraft_run_summary.json",
+      "sha256": "868bbbfde0925ee0dcfec7fb2acd85ed78ae9cecabe70144e13a1f1cad363a9e"
+    },
+    {
+      "bytes": 1118,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-6/failure_csv.csv",
+      "sha256": "3a69aa45b1f8863f59eb11a82e17c0e3d72f4f878b0b506b686d538703fd0e87"
+    },
+    {
+      "bytes": 3890,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-6/final_design_stats.csv",
+      "sha256": "6e8023f7a6ddf70128ef37615baa59177e4e1a44376f5f2aeb16760ea9d2710e"
+    },
+    {
+      "bytes": 3885,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-6/mpnn_design_stats.csv",
+      "sha256": "bfbbb80517b06f3db6ad890aab4e6f608e45979a4dfaa873ac6f5901afb2afb4"
+    },
+    {
+      "bytes": 1035,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-6/settings.json",
+      "sha256": "2d5f56c841aa32efa7d9667213cb7f7405ee6c9a13573b300441a62ac89ba75d"
+    },
+    {
+      "bytes": 1261,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-6/trajectory_stats.csv",
+      "sha256": "a6759fe92a661bb10d4747a1b027ff62a862e803fb8d04643c8fb4c5e041b7ab"
+    },
+    {
+      "bytes": 309850,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-7/Trajectory/Clashing/hantaan-gc-site3-scout-7_l112_s373144.pdb",
+      "sha256": "e2c7ec6ff0ac603960f72e3629e4b30b8f51bf1d9621dab75e1d13cccbe34a73"
+    },
+    {
+      "bytes": 293569,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-7/Trajectory/Clashing/hantaan-gc-site3-scout-7_l82_s201688.pdb",
+      "sha256": "3d37532d201f3235246d7fdb7e8c233de26f958d8c4f23262694c21a3c71e0c6"
+    },
+    {
+      "bytes": 296728,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-7/Trajectory/Clashing/hantaan-gc-site3-scout-7_l89_s230710.pdb",
+      "sha256": "d0448b038de2f1d7b53c5ce1d8dbf1524fa5674acc81a1174636163c30cf48b3"
+    },
+    {
+      "bytes": 294217,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-7/Trajectory/Clashing/hantaan-gc-site3-scout-7_l90_s786547.pdb",
+      "sha256": "51c39773710c14724b1e59aaee1076e6f42f610fbd056e8efa6d2678228c77de"
+    },
+    {
+      "bytes": 384,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-7/bindcraft_run_summary.json",
+      "sha256": "868bbbfde0925ee0dcfec7fb2acd85ed78ae9cecabe70144e13a1f1cad363a9e"
+    },
+    {
+      "bytes": 1118,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-7/failure_csv.csv",
+      "sha256": "0e3396dfa22c54753592fd5aabc8e99bdc9e790c4b66e28e12f17b95ed0443f6"
+    },
+    {
+      "bytes": 3890,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-7/final_design_stats.csv",
+      "sha256": "6e8023f7a6ddf70128ef37615baa59177e4e1a44376f5f2aeb16760ea9d2710e"
+    },
+    {
+      "bytes": 3885,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-7/mpnn_design_stats.csv",
+      "sha256": "bfbbb80517b06f3db6ad890aab4e6f608e45979a4dfaa873ac6f5901afb2afb4"
+    },
+    {
+      "bytes": 1035,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-7/settings.json",
+      "sha256": "2d5f56c841aa32efa7d9667213cb7f7405ee6c9a13573b300441a62ac89ba75d"
+    },
+    {
+      "bytes": 1885,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-7/trajectory_stats.csv",
+      "sha256": "0b997e39644cfa68f8e1ff6224e964d7cb325642967b4d25dccdfd73d832c199"
+    },
+    {
+      "bytes": 309526,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-8/Trajectory/Clashing/hantaan-gc-site3-scout-8_l105_s579443.pdb",
+      "sha256": "1a1dde0b3a12bf25f3c93aaf29a8d04a28e06f24339903f573fa13add4006791"
+    },
+    {
+      "bytes": 294379,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-8/Trajectory/Clashing/hantaan-gc-site3-scout-8_l84_s396611.pdb",
+      "sha256": "801058f7553a99f8f7a40f74e69037b8c670e9b0d601a54d7a07c4217e294b65"
+    },
+    {
+      "bytes": 384,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-8/bindcraft_run_summary.json",
+      "sha256": "868bbbfde0925ee0dcfec7fb2acd85ed78ae9cecabe70144e13a1f1cad363a9e"
+    },
+    {
+      "bytes": 1118,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-8/failure_csv.csv",
+      "sha256": "b6afc6f4dbc63a1e79a5df91c89c6503ded2000706827836fea6acf5827ecf23"
+    },
+    {
+      "bytes": 3890,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-8/final_design_stats.csv",
+      "sha256": "6e8023f7a6ddf70128ef37615baa59177e4e1a44376f5f2aeb16760ea9d2710e"
+    },
+    {
+      "bytes": 3885,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-8/mpnn_design_stats.csv",
+      "sha256": "bfbbb80517b06f3db6ad890aab4e6f608e45979a4dfaa873ac6f5901afb2afb4"
+    },
+    {
+      "bytes": 1035,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-8/settings.json",
+      "sha256": "2d5f56c841aa32efa7d9667213cb7f7405ee6c9a13573b300441a62ac89ba75d"
+    },
+    {
+      "bytes": 1898,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-8/trajectory_stats.csv",
+      "sha256": "df065cfddc1bccc00198e2cc0460f464a25e149f983f32111942053b85be87b0"
+    },
+    {
+      "bytes": 301264,
+      "kind": "clashing_pdb",
+      "path": "hantaan-gc-site3-scout-9/Trajectory/Clashing/hantaan-gc-site3-scout-9_l96_s385140.pdb",
+      "sha256": "cb45fcc7037916b5684cc5d1aca243572e4c8c61b72a21ab8e1b4ad141996d00"
+    },
+    {
+      "bytes": 384,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-9/bindcraft_run_summary.json",
+      "sha256": "868bbbfde0925ee0dcfec7fb2acd85ed78ae9cecabe70144e13a1f1cad363a9e"
+    },
+    {
+      "bytes": 1117,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-9/failure_csv.csv",
+      "sha256": "5d116c09f38e13cf0e45706fe312b17a595d27a653982771da9e930f8ba57065"
+    },
+    {
+      "bytes": 3890,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-9/final_design_stats.csv",
+      "sha256": "6e8023f7a6ddf70128ef37615baa59177e4e1a44376f5f2aeb16760ea9d2710e"
+    },
+    {
+      "bytes": 3885,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-9/mpnn_design_stats.csv",
+      "sha256": "bfbbb80517b06f3db6ad890aab4e6f608e45979a4dfaa873ac6f5901afb2afb4"
+    },
+    {
+      "bytes": 1035,
+      "kind": "run_json",
+      "path": "hantaan-gc-site3-scout-9/settings.json",
+      "sha256": "2d5f56c841aa32efa7d9667213cb7f7405ee6c9a13573b300441a62ac89ba75d"
+    },
+    {
+      "bytes": 1919,
+      "kind": "csv",
+      "path": "hantaan-gc-site3-scout-9/trajectory_stats.csv",
+      "sha256": "0b667ee18e1c866e784aec1711e4b76bbeb9886bf53f6438debf1411fcff72c7"
+    }
+  ],
+  "selection": {
+    "categories": {
+      "Clashing": 33
+    },
+    "clashing_pdb_count": 33,
+    "csv_count": 40,
+    "excluded": "32 LowConfidence PDBs, Relaxed models, direct Trajectory PDBs, UUID-prefixed duplicates, and all other artifacts",
+    "interpretation": "Requested raw Clashing models for SITE-3 failure analysis only; not accepted designs or salvage candidates",
+    "run_json_count": 20
+  },
+  "source_archive_sha256": "ea5bde79a77bc4673d084dd14ef8a3a4a844c2ffa7e2ee38273bf8757903f6c7",
+  "source_batch": "hantaan-gc-site3-scout"
+}

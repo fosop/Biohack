@@ -1,0 +1,5 @@
+{
+  "status": "no_design_accepted",
+  "stopped_at_runtime_cap": true,
+  "summary_text": "The run reached its Maximum Run Time before any design passed all of BindCraft's filters, so there are no accepted designs. The trajectories that were attempted are in the Trajectory folder and the per-design stats CSVs show which filters rejected them. To keep searching, submit another job."
+}
