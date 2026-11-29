@@ -1,0 +1,840 @@
+{
+  "status": "ok",
+  "created_at": "2026-11-29T00:21:59.152382+00:00",
+  "input": {
+    "path": "C:\\Users\\Don\\biohack\\Biohack\\HTNV_TOP100_protein_qc.csv",
+    "sha256": "7dbb4a9ebe1aa69377db1d5eb2cb5b46f239ee47f9b4ff984fa282584abc8409",
+    "design_count": 100,
+    "expected_design_count": 100,
+    "design_count_matches_expected": true,
+    "headers": [
+      "job",
+      "site",
+      "format",
+      "id",
+      "sequence",
+      "seq_len",
+      "evidence",
+      "ipSAE_min",
+      "b2_iptm",
+      "b2_plddt",
+      "b2_ptm",
+      "epitope_hit",
+      "contact_pLDDT",
+      "n_contacts",
+      "LIS",
+      "pDockQ2",
+      "gates_passed",
+      "gate_scRMSD",
+      "gate_expression",
+      "gate_epitope",
+      "gate_pLDDT",
+      "gate_pTM",
+      "gate_ipTM",
+      "gate_ipSAE_std",
+      "gate_no_tail",
+      "qc_composite",
+      "neg_filter_rmsd_design",
+      "bindsite_under_4rmsd",
+      "delta_sasa_refolded",
+      "plip_hbonds_refolded",
+      "instability",
+      "gravy",
+      "pI",
+      "cys_count",
+      "liability_severity",
+      "liability_band",
+      "max_hydrophobic_run",
+      "ALA_fraction",
+      "replicate",
+      "shortlist",
+      "folds_ok",
+      "on_epitope_4A",
+      "on_epitope_5A",
+      "scaffold_like",
+      "adaptyv_ipSAE_15_15",
+      "bindsite_under_5rmsd",
+      "bindsite_under_8rmsd",
+      "neg_filter_rmsd",
+      "design_to_target_iptm",
+      "min_design_to_target_pae",
+      "plip_saltbridge_refolded",
+      "liability_score",
+      "complex_plddt",
+      "design_ipsae_min",
+      "pass_filters",
+      "final_rank",
+      "designed_sequence",
+      "designed_chain_sequence",
+      "design_ptm",
+      "design_largest_hydrophobic_patch_refolded",
+      "file_name",
+      "liability_violations_summary",
+      "bindsite_under_3rmsd",
+      "bindsite_under_6rmsd",
+      "bindsite_under_7rmsd",
+      "bindsite_under_9rmsd",
+      "design_iiptm",
+      "design_residue_iptm",
+      "design_to_target_ipsae",
+      "complex_iplddt",
+      "complex_pde",
+      "complex_ipde",
+      "ipSAE_AB",
+      "pDockQ_AB",
+      "pDockQ2_AB",
+      "ipSAE_BA",
+      "pDockQ_BA",
+      "pDockQ2_BA",
+      "ipSAE_AB_max",
+      "pDockQ_AB_max",
+      "pDockQ2_AB_max",
+      "ipSAE_AB_min",
+      "pDockQ2_AB_min",
+      "liab_deamidation",
+      "liab_isomerization",
+      "liab_n_glycosylation",
+      "liab_polybasic",
+      "liab_hydrophobic_run",
+      "unpaired_cys",
+      "aromaticity",
+      "frac_helix",
+      "frac_sheet",
+      "qc_expression_pass",
+      "qc_structural_pass",
+      "cpu_stage_pass",
+      "ipSAE_max",
+      "cpu_key"
+    ],
+    "resolved_columns": {
+      "pLDDT": "b2_plddt",
+      "ipTM": "b2_iptm",
+      "design_id": "id",
+      "sequence": "sequence",
+      "pass_filters": "pass_filters",
+      "ipSAE_min": "ipSAE_min",
+      "instability_index": "instability",
+      "GRAVY": "gravy"
+    },
+    "column_overrides": [
+      "pLDDT=b2_plddt",
+      "ipTM=b2_iptm"
+    ],
+    "plddt_scale_applied": "unit"
+  },
+  "adaptyv_source": {
+    "repository": "https://github.com/adaptyvbio/protein-design-skills",
+    "commit": "59dd63374314baa2fb1f9864f190775bd7466647",
+    "primary_skill": "https://raw.githubusercontent.com/adaptyvbio/protein-design-skills/59dd63374314baa2fb1f9864f190775bd7466647/skills/protein-qc/SKILL.md",
+    "binding_reference": "https://raw.githubusercontent.com/adaptyvbio/protein-design-skills/59dd63374314baa2fb1f9864f190775bd7466647/skills/protein-qc/references/binding-qc.md",
+    "expression_reference": "https://raw.githubusercontent.com/adaptyvbio/protein-design-skills/59dd63374314baa2fb1f9864f190775bd7466647/skills/protein-qc/references/expression-qc.md",
+    "structural_reference": "https://raw.githubusercontent.com/adaptyvbio/protein-design-skills/59dd63374314baa2fb1f9864f190775bd7466647/skills/protein-qc/references/structural-qc.md"
+  },
+  "source_discrepancies": [
+    "The requested profile mixes standard and stringent thresholds: PAE_interaction < 10 \u00c5 and shape_complementarity > 0.62 are stringent in the main quick-reference table, while the other requested numeric cutoffs are standard.",
+    "The main SKILL.md gives stringent shape complementarity > 0.62, whereas references/binding-qc.md gives > 0.60. This audit follows SKILL.md (> 0.62).",
+    "The main quick-reference standard PAE_interaction cutoff is < 12 \u00c5, but the sequential pipeline and binding-qc.md filtering strategy use < 10 \u00c5. The named standard profile here follows the quick-reference table (< 12 \u00c5).",
+    "The main SKILL.md hydrophobic-run pattern is [AILMFWVY]{6,}, while the expression-qc example uses VILMFYW and omits alanine. This audit follows SKILL.md and includes alanine.",
+    "The main SKILL.md liability scan includes N[GSNTH], while the requested liability audit is limited to NG/NS. Other liability motifs are therefore outside this audit's scope.",
+    "The expression-qc find_hydrophobic_runs example does not flush a run reaching the final residue. This audit uses the main SKILL.md regular expression so terminal runs count."
+  ],
+  "caveats": [
+    "Adaptyv protein-qc does not define one canonical pass_filters boolean combining every metric and liability. derived_pass is an explicit audit policy: every available numeric criterion and the requested-liability LOW-severity criterion must pass; any observed failure makes it false; otherwise unavailable criteria make it not_evaluable.",
+    "A liability severity score <= 15 (LOW) is considered acceptable for the derived policy. Individual motif flags are still reported and are not hidden by an acceptable total.",
+    "Only precomputed CSV metrics are thresholded. Missing model- or structure-derived values are not inferred from sequences or treated as scientific failures.",
+    "The standard and stringent profiles cover only the nine requested numeric metrics. Adaptyv also lists pTM, interface BUNS, ESM2 PLL, folding delta-G, and additional detailed-reference checks; those are outside derived_pass in this audit.",
+    "ipSAE_min must be the minimum of the two asymmetric ipSAE directions. A generic ipSAE column is not automatically accepted as ipSAE_min.",
+    "QC metrics are pre-screening filters, not predictors of experimental binding affinity."
+  ],
+  "profiles": {
+    "requested": {
+      "description": "User-requested hybrid: Adaptyv standard cutoffs except stringent PAE_interaction and shape_complementarity. This is not an official named Adaptyv profile.",
+      "metrics": {
+        "pLDDT": {
+          "criterion": "> 0.85",
+          "passed": 60,
+          "failed": 0,
+          "missing": 40,
+          "invalid": 0,
+          "evaluated": 60,
+          "total": 100
+        },
+        "scRMSD": {
+          "criterion": "< 2 Angstrom",
+          "passed": 0,
+          "failed": 0,
+          "missing": 100,
+          "invalid": 0,
+          "evaluated": 0,
+          "total": 100
+        },
+        "ipSAE_min": {
+          "criterion": "> 0.61",
+          "passed": 0,
+          "failed": 60,
+          "missing": 40,
+          "invalid": 0,
+          "evaluated": 60,
+          "total": 100
+        },
+        "ipTM": {
+          "criterion": "> 0.5",
+          "passed": 21,
+          "failed": 39,
+          "missing": 40,
+          "invalid": 0,
+          "evaluated": 60,
+          "total": 100
+        },
+        "PAE_interaction": {
+          "criterion": "< 10 Angstrom",
+          "passed": 0,
+          "failed": 0,
+          "missing": 100,
+          "invalid": 0,
+          "evaluated": 0,
+          "total": 100
+        },
+        "shape_complementarity": {
+          "criterion": "> 0.62",
+          "passed": 0,
+          "failed": 0,
+          "missing": 100,
+          "invalid": 0,
+          "evaluated": 0,
+          "total": 100
+        },
+        "interface_dG": {
+          "criterion": "< -10 kcal/mol",
+          "passed": 0,
+          "failed": 0,
+          "missing": 100,
+          "invalid": 0,
+          "evaluated": 0,
+          "total": 100
+        },
+        "instability_index": {
+          "criterion": "< 40",
+          "passed": 98,
+          "failed": 2,
+          "missing": 0,
+          "invalid": 0,
+          "evaluated": 100,
+          "total": 100
+        },
+        "GRAVY": {
+          "criterion": "< 0.4",
+          "passed": 98,
+          "failed": 2,
+          "missing": 0,
+          "invalid": 0,
+          "evaluated": 100,
+          "total": 100
+        }
+      },
+      "derived_pass": {
+        "true": 0,
+        "false": 71,
+        "not_evaluable": 29,
+        "total": 100
+      },
+      "reported_pass_filters_comparison": {
+        "matrix": {
+          "true": {
+            "true": 0,
+            "false": 1,
+            "not_evaluable": 1
+          },
+          "false": {
+            "true": 0,
+            "false": 70,
+            "not_evaluable": 28
+          },
+          "missing": {
+            "true": 0,
+            "false": 0,
+            "not_evaluable": 0
+          },
+          "invalid": {
+            "true": 0,
+            "false": 0,
+            "not_evaluable": 0
+          }
+        },
+        "reported_false_reproduced_as_false": 70,
+        "reported_false_contradicted_by_pass": 0,
+        "reported_true_contradicted_by_fail": 1
+      }
+    },
+    "standard": {
+      "description": "Adaptyv SKILL.md quick-reference standard cutoffs, restricted to the metrics requested for this audit.",
+      "metrics": {
+        "pLDDT": {
+          "criterion": "> 0.85",
+          "passed": 60,
+          "failed": 0,
+          "missing": 40,
+          "invalid": 0,
+          "evaluated": 60,
+          "total": 100
+        },
+        "scRMSD": {
+          "criterion": "< 2 Angstrom",
+          "passed": 0,
+          "failed": 0,
+          "missing": 100,
+          "invalid": 0,
+          "evaluated": 0,
+          "total": 100
+        },
+        "ipSAE_min": {
+          "criterion": "> 0.61",
+          "passed": 0,
+          "failed": 60,
+          "missing": 40,
+          "invalid": 0,
+          "evaluated": 60,
+          "total": 100
+        },
+        "ipTM": {
+          "criterion": "> 0.5",
+          "passed": 21,
+          "failed": 39,
+          "missing": 40,
+          "invalid": 0,
+          "evaluated": 60,
+          "total": 100
+        },
+        "PAE_interaction": {
+          "criterion": "< 12 Angstrom",
+          "passed": 0,
+          "failed": 0,
+          "missing": 100,
+          "invalid": 0,
+          "evaluated": 0,
+          "total": 100
+        },
+        "shape_complementarity": {
+          "criterion": "> 0.5",
+          "passed": 0,
+          "failed": 0,
+          "missing": 100,
+          "invalid": 0,
+          "evaluated": 0,
+          "total": 100
+        },
+        "interface_dG": {
+          "criterion": "< -10 kcal/mol",
+          "passed": 0,
+          "failed": 0,
+          "missing": 100,
+          "invalid": 0,
+          "evaluated": 0,
+          "total": 100
+        },
+        "instability_index": {
+          "criterion": "< 40",
+          "passed": 98,
+          "failed": 2,
+          "missing": 0,
+          "invalid": 0,
+          "evaluated": 100,
+          "total": 100
+        },
+        "GRAVY": {
+          "criterion": "< 0.4",
+          "passed": 98,
+          "failed": 2,
+          "missing": 0,
+          "invalid": 0,
+          "evaluated": 100,
+          "total": 100
+        }
+      },
+      "derived_pass": {
+        "true": 0,
+        "false": 71,
+        "not_evaluable": 29,
+        "total": 100
+      },
+      "reported_pass_filters_comparison": {
+        "matrix": {
+          "true": {
+            "true": 0,
+            "false": 1,
+            "not_evaluable": 1
+          },
+          "false": {
+            "true": 0,
+            "false": 70,
+            "not_evaluable": 28
+          },
+          "missing": {
+            "true": 0,
+            "false": 0,
+            "not_evaluable": 0
+          },
+          "invalid": {
+            "true": 0,
+            "false": 0,
+            "not_evaluable": 0
+          }
+        },
+        "reported_false_reproduced_as_false": 70,
+        "reported_false_contradicted_by_pass": 0,
+        "reported_true_contradicted_by_fail": 1
+      }
+    },
+    "stringent": {
+      "description": "Adaptyv SKILL.md quick-reference stringent cutoffs, restricted to the metrics requested for this audit.",
+      "metrics": {
+        "pLDDT": {
+          "criterion": "> 0.9",
+          "passed": 6,
+          "failed": 54,
+          "missing": 40,
+          "invalid": 0,
+          "evaluated": 60,
+          "total": 100
+        },
+        "scRMSD": {
+          "criterion": "< 1.5 Angstrom",
+          "passed": 0,
+          "failed": 0,
+          "missing": 100,
+          "invalid": 0,
+          "evaluated": 0,
+          "total": 100
+        },
+        "ipSAE_min": {
+          "criterion": "> 0.7",
+          "passed": 0,
+          "failed": 60,
+          "missing": 40,
+          "invalid": 0,
+          "evaluated": 60,
+          "total": 100
+        },
+        "ipTM": {
+          "criterion": "> 0.6",
+          "passed": 14,
+          "failed": 46,
+          "missing": 40,
+          "invalid": 0,
+          "evaluated": 60,
+          "total": 100
+        },
+        "PAE_interaction": {
+          "criterion": "< 10 Angstrom",
+          "passed": 0,
+          "failed": 0,
+          "missing": 100,
+          "invalid": 0,
+          "evaluated": 0,
+          "total": 100
+        },
+        "shape_complementarity": {
+          "criterion": "> 0.62",
+          "passed": 0,
+          "failed": 0,
+          "missing": 100,
+          "invalid": 0,
+          "evaluated": 0,
+          "total": 100
+        },
+        "interface_dG": {
+          "criterion": "< -15 kcal/mol",
+          "passed": 0,
+          "failed": 0,
+          "missing": 100,
+          "invalid": 0,
+          "evaluated": 0,
+          "total": 100
+        },
+        "instability_index": {
+          "criterion": "< 30",
+          "passed": 43,
+          "failed": 57,
+          "missing": 0,
+          "invalid": 0,
+          "evaluated": 100,
+          "total": 100
+        },
+        "GRAVY": {
+          "criterion": "< 0.2",
+          "passed": 95,
+          "failed": 5,
+          "missing": 0,
+          "invalid": 0,
+          "evaluated": 100,
+          "total": 100
+        }
+      },
+      "derived_pass": {
+        "true": 0,
+        "false": 89,
+        "not_evaluable": 11,
+        "total": 100
+      },
+      "reported_pass_filters_comparison": {
+        "matrix": {
+          "true": {
+            "true": 0,
+            "false": 1,
+            "not_evaluable": 1
+          },
+          "false": {
+            "true": 0,
+            "false": 88,
+            "not_evaluable": 10
+          },
+          "missing": {
+            "true": 0,
+            "false": 0,
+            "not_evaluable": 0
+          },
+          "invalid": {
+            "true": 0,
+            "false": 0,
+            "not_evaluable": 0
+          }
+        },
+        "reported_false_reproduced_as_false": 88,
+        "reported_false_contradicted_by_pass": 0,
+        "reported_true_contradicted_by_fail": 1
+      }
+    }
+  },
+  "liabilities": {
+    "scope": "Odd cysteines, NG/NS, [KR]{3,}, and SKILL.md [AILMFWVY]{6,} only",
+    "positions": "1-based",
+    "severity_policy": "LOW <= 15; MODERATE 16-35; HIGH 36-60; CRITICAL >= 61; cap score at 100",
+    "evaluated_sequences": 100,
+    "missing_sequences": 0,
+    "acceptable_low_severity": 69,
+    "unacceptable_above_low_severity": 31,
+    "clean_no_requested_hits": 32,
+    "severity_levels": {
+      "LOW": 69,
+      "MODERATE": 28,
+      "HIGH": 3,
+      "CRITICAL": 0
+    },
+    "checks": {
+      "odd_cysteines": {
+        "designs_flagged": 0,
+        "total_hits": 0,
+        "total_designs": 100
+      },
+      "deamidation_NG": {
+        "designs_flagged": 15,
+        "total_hits": 17,
+        "total_designs": 100
+      },
+      "deamidation_NS": {
+        "designs_flagged": 56,
+        "total_hits": 93,
+        "total_designs": 100
+      },
+      "polybasic": {
+        "designs_flagged": 0,
+        "total_hits": 0,
+        "total_designs": 100
+      },
+      "hydrophobic_run": {
+        "designs_flagged": 27,
+        "total_hits": 30,
+        "total_designs": 100
+      }
+    },
+    "total_designs": 100
+  },
+  "htnv_cohort_audit": {
+    "cohort": {
+      "total": 100,
+      "unique_job_and_id": 100,
+      "unique_sequences": 100,
+      "evidence_counts": {
+        "GPU_benchmarked": 60,
+        "CPU_only": 40
+      }
+    },
+    "headline_counts": {
+      "exact_ipSAE_min_failed": 60,
+      "exact_ipSAE_min_passed": 0,
+      "exact_ipSAE_min_missing": 40,
+      "best_available_ipSAE_failed_sensitivity": 100,
+      "best_available_ipSAE_passed_sensitivity": 0,
+      "adaptyv_odd_cysteine_failures": 0,
+      "dario_unpaired_cys_annotation_designs": 44,
+      "dario_polyreactivity_annotation_designs": 44,
+      "reported_pass_filters_true": 2,
+      "reported_pass_filters_false": 98,
+      "reported_true_but_gate_ipSAE_std_false": 2
+    },
+    "failure_mode_distribution": {
+      "exact_ipSAE_min": {
+        "column": "ipSAE_min",
+        "criterion": "> 0.61",
+        "passed": 0,
+        "failed": 60,
+        "missing": 40,
+        "invalid": 0,
+        "evaluated": 60,
+        "total": 100,
+        "pass_rate_of_evaluated_percent": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.382947
+      },
+      "design_ipsae_min_secondary_column": {
+        "column": "design_ipsae_min",
+        "criterion": "> 0.61",
+        "passed": 0,
+        "failed": 100,
+        "missing": 0,
+        "invalid": 0,
+        "evaluated": 100,
+        "total": 100,
+        "pass_rate_of_evaluated_percent": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.17973
+      },
+      "best_available_ipSAE_sensitivity": {
+        "criterion": "ipSAE-min-like value > 0.61",
+        "selection_rule": "Use exact ipSAE_min; only when it is blank, use design_ipsae_min",
+        "passed": 0,
+        "failed": 100,
+        "missing": 0,
+        "invalid": 0,
+        "evaluated": 100,
+        "total": 100,
+        "pass_rate_of_evaluated_percent": 0.0,
+        "maximum": 0.382947,
+        "source_counts": {
+          "ipSAE_min": 60,
+          "design_ipsae_min_fallback": 40
+        },
+        "interpretation": "Cohort-wide sensitivity analysis, not a claim that design_ipsae_min is identical to the Boltz-2 ipSAE_min column"
+      },
+      "b2_ipTM": {
+        "column": "b2_iptm",
+        "criterion": "> 0.5",
+        "passed": 21,
+        "failed": 39,
+        "missing": 40,
+        "invalid": 0,
+        "evaluated": 60,
+        "total": 100,
+        "pass_rate_of_evaluated_percent": 35.0,
+        "minimum": 0.1278137415647506,
+        "maximum": 0.8417315483093262
+      },
+      "b2_pLDDT": {
+        "column": "b2_plddt",
+        "criterion": "> 0.85",
+        "passed": 60,
+        "failed": 0,
+        "missing": 40,
+        "invalid": 0,
+        "evaluated": 60,
+        "total": 100,
+        "pass_rate_of_evaluated_percent": 100.0,
+        "minimum": 0.8600107431411743,
+        "maximum": 0.9181002378463744
+      },
+      "b2_pTM": {
+        "column": "b2_ptm",
+        "criterion": "> 0.7",
+        "passed": 60,
+        "failed": 0,
+        "missing": 40,
+        "invalid": 0,
+        "evaluated": 60,
+        "total": 100,
+        "pass_rate_of_evaluated_percent": 100.0,
+        "minimum": 0.7043787240982056,
+        "maximum": 0.8517478704452515
+      },
+      "instability": {
+        "column": "instability",
+        "criterion": "< 40",
+        "passed": 98,
+        "failed": 2,
+        "missing": 0,
+        "invalid": 0,
+        "evaluated": 100,
+        "total": 100,
+        "pass_rate_of_evaluated_percent": 98.0,
+        "minimum": -4.69,
+        "maximum": 47.56
+      },
+      "GRAVY": {
+        "column": "gravy",
+        "criterion": "< 0.4",
+        "passed": 98,
+        "failed": 2,
+        "missing": 0,
+        "invalid": 0,
+        "evaluated": 100,
+        "total": 100,
+        "pass_rate_of_evaluated_percent": 98.0,
+        "minimum": -0.81,
+        "maximum": 0.744
+      },
+      "odd_cysteines_from_sequence": {
+        "criterion": "Odd cysteine count is flagged",
+        "failed": 0,
+        "passed": 100,
+        "total": 100,
+        "structured_unpaired_cys_nonzero": 0,
+        "cys_count_column_mismatches": 0
+      },
+      "polybasic_runs_from_sequence": {
+        "criterion": "[KR]{3,} is flagged",
+        "failed": 0,
+        "total": 100
+      },
+      "hydrophobic_runs_from_sequence": {
+        "criterion": "[AILMFWVY]{6,} is flagged",
+        "failed": 27,
+        "total": 100
+      },
+      "dario_annotations": {
+        "Polyreactive": {
+          "designs_flagged": 44,
+          "total_annotation_instances": 207,
+          "total": 100,
+          "source_column": "liability_violations_summary",
+          "status": "Dario-reported annotation; no polyreactivity criterion exists in the reviewed Adaptyv protein-qc reference"
+        },
+        "UnpairedCys": {
+          "designs_flagged": 44,
+          "total_annotation_instances": 88,
+          "total": 100,
+          "source_column": "liability_violations_summary",
+          "status": "Dario-reported free-cysteine annotation; distinct from Adaptyv's odd-count rule"
+        }
+      },
+      "dario_liability_bands": {
+        "LOW": 36,
+        "MODERATE": 48,
+        "HIGH": 15,
+        "CRITICAL": 1
+      }
+    },
+    "reported_gates": {
+      "gate_scRMSD": {
+        "column": "gate_scRMSD",
+        "true": 89,
+        "false": 11,
+        "missing": 0,
+        "invalid": 0,
+        "total": 100
+      },
+      "gate_expression": {
+        "column": "gate_expression",
+        "true": 96,
+        "false": 4,
+        "missing": 0,
+        "invalid": 0,
+        "total": 100
+      },
+      "gate_pLDDT": {
+        "column": "gate_pLDDT",
+        "true": 60,
+        "false": 40,
+        "missing": 0,
+        "invalid": 0,
+        "total": 100
+      },
+      "gate_pTM": {
+        "column": "gate_pTM",
+        "true": 60,
+        "false": 40,
+        "missing": 0,
+        "invalid": 0,
+        "total": 100
+      },
+      "gate_ipTM": {
+        "column": "gate_ipTM",
+        "true": 21,
+        "false": 79,
+        "missing": 0,
+        "invalid": 0,
+        "total": 100
+      },
+      "gate_ipSAE_std": {
+        "column": "gate_ipSAE_std",
+        "true": 0,
+        "false": 100,
+        "missing": 0,
+        "invalid": 0,
+        "total": 100
+      },
+      "gate_no_tail": {
+        "column": "gate_no_tail",
+        "true": 73,
+        "false": 27,
+        "missing": 0,
+        "invalid": 0,
+        "total": 100
+      }
+    },
+    "reported_pass_filters": {
+      "column": "pass_filters",
+      "true": 2,
+      "false": 98,
+      "missing": 0,
+      "invalid": 0,
+      "total": 100
+    },
+    "methodological_notes": [
+      "Forty CPU_only rows have no exact ipSAE_min; they are missing, not ipSAE failures in the exact-column analysis.",
+      "The all-row fallback is reported separately because design_ipsae_min and ipSAE_min are different columns with different value distributions.",
+      "No odd cysteine counts occur in this cohort. Dario's UnpairedCys free-text annotations therefore cannot be quoted as Adaptyv odd-count failures.",
+      "Polyreactivity is a Dario free-text annotation, not a threshold defined by the reviewed Adaptyv protein-qc skill.",
+      "Two pass_filters=True rows coexist with gate_ipSAE_std=False, so pass_filters is not equivalent to passing Adaptyv's ipSAE_min filter."
+    ],
+    "pitch_examples": [
+      {
+        "csv_row": 4,
+        "job": "htnv-site3-s3-nano-a",
+        "design_id": "design_spec_04",
+        "evidence": "GPU_benchmarked",
+        "ipSAE_min": 0.286387,
+        "cysteine_count_from_sequence": 2,
+        "adaptyv_odd_cysteine_failure": false,
+        "dario_annotations": [
+          "Polyreactivex3(pos8-94,sev5)",
+          "UnpairedCysx2(pos22-96,sev10)"
+        ],
+        "quote": "design_spec_04 (job htnv-site3-s3-nano-a, CSV row 4) has ipSAE_min=0.286387, which does not satisfy Adaptyv ipSAE_min > 0.61. Dario's liability summary reports \"Polyreactivex3(pos8-94,sev5)\" and \"UnpairedCysx2(pos22-96,sev10)\". The sequence has 2 cysteines, so the UnpairedCys annotation is not an Adaptyv odd-cysteine-count failure."
+      },
+      {
+        "csv_row": 6,
+        "job": "htnv-final-sx-nano-a",
+        "design_id": "design_spec_27",
+        "evidence": "GPU_benchmarked",
+        "ipSAE_min": 0.254865,
+        "cysteine_count_from_sequence": 2,
+        "adaptyv_odd_cysteine_failure": false,
+        "dario_annotations": [
+          "Polyreactivex2(pos8-95,sev5)",
+          "UnpairedCysx2(pos22-97,sev10)"
+        ],
+        "quote": "design_spec_27 (job htnv-final-sx-nano-a, CSV row 6) has ipSAE_min=0.254865, which does not satisfy Adaptyv ipSAE_min > 0.61. Dario's liability summary reports \"Polyreactivex2(pos8-95,sev5)\" and \"UnpairedCysx2(pos22-97,sev10)\". The sequence has 2 cysteines, so the UnpairedCys annotation is not an Adaptyv odd-cysteine-count failure."
+      },
+      {
+        "csv_row": 49,
+        "job": "htnv-final-sx-mini-b",
+        "design_id": "design_spec_28",
+        "evidence": "GPU_benchmarked",
+        "ipSAE_min": 0.0,
+        "reported_pass_filters": "True",
+        "reported_gate_ipSAE_std": "False",
+        "quote": "design_spec_28 (job htnv-final-sx-mini-b, CSV row 49) is marked pass_filters=True, but its exact ipSAE_min=0.0 does not satisfy Adaptyv ipSAE_min > 0.61 and gate_ipSAE_std=False."
+      }
+    ]
+  },
+  "wall_seconds": 0.027739
+}

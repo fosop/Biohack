@@ -1,0 +1,137 @@
+{
+  "schema": "forgefold-operational-reconciliation/v1",
+  "job_name": "hantaan-gc-a5-rfdiffusion",
+  "reconciled_at_utc": "2026-11-29T08:11:50Z",
+  "scope": {
+    "biological_jobs_launched": 0,
+    "biological_contents_opened": false,
+    "candidate_scores_evaluated": false,
+    "downstream_biological_pipelines_run": false,
+    "experimental_submission_preparation_run": false,
+    "signed_download_urls_retained": false,
+    "note": "Derived redacted administrative snapshot, not a raw provider export. Existing provider and local execution artifacts were not overwritten."
+  },
+  "timestamp_boundary": "Provider job-row timestamps are reproduced verbatim and contain no explicit timezone offset. Related S3 metadata uses +00:00/GMT. Elapsed calculations use within-row differences and do not require a timezone assumption.",
+  "provider_status": {
+    "source": "Tamarind MCP getJobs",
+    "parent": {
+      "job_name": "hantaan-gc-a5-rfdiffusion",
+      "type": "batch",
+      "job_status": "Complete",
+      "batch_status": "Complete",
+      "created": "2026-11-29 02:52:37",
+      "started": "2026-11-29 03:00:18",
+      "completed": "2026-11-29 03:24:26",
+      "created_to_started_seconds": 461,
+      "started_to_completed_seconds": 1448,
+      "created_to_completed_seconds": 1909
+    },
+    "children": [
+      {"job_name": "hantaan-gc-a5-rfdiffusion-0", "job_status": "Complete", "created": "2026-11-29 02:52:37", "started": "2026-11-29 03:20:23", "completed": "2026-11-29 03:21:39", "elapsed_seconds": 76},
+      {"job_name": "hantaan-gc-a5-rfdiffusion-1", "job_status": "Complete", "created": "2026-11-29 02:52:37", "started": "2026-11-29 03:20:25", "completed": "2026-11-29 03:21:48", "elapsed_seconds": 83},
+      {"job_name": "hantaan-gc-a5-rfdiffusion-2", "job_status": "Complete", "created": "2026-11-29 02:52:37", "started": "2026-11-29 03:23:16", "completed": "2026-11-29 03:24:26", "elapsed_seconds": 70},
+      {"job_name": "hantaan-gc-a5-rfdiffusion-3", "job_status": "Complete", "created": "2026-11-29 02:52:37", "started": "2026-11-29 03:17:52", "completed": "2026-11-29 03:18:59", "elapsed_seconds": 67},
+      {"job_name": "hantaan-gc-a5-rfdiffusion-4", "job_status": "Complete", "created": "2026-11-29 02:52:37", "started": "2026-11-29 03:20:27", "completed": "2026-11-29 03:22:15", "elapsed_seconds": 108},
+      {"job_name": "hantaan-gc-a5-rfdiffusion-5", "job_status": "Complete", "created": "2026-11-29 02:52:37", "started": "2026-11-29 03:20:21", "completed": "2026-11-29 03:21:45", "elapsed_seconds": 84},
+      {"job_name": "hantaan-gc-a5-rfdiffusion-6", "job_status": "Complete", "created": "2026-11-29 02:52:37", "started": "2026-11-29 03:20:22", "completed": "2026-11-29 03:21:40", "elapsed_seconds": 78},
+      {"job_name": "hantaan-gc-a5-rfdiffusion-7", "job_status": "Complete", "created": "2026-11-29 02:52:37", "started": "2026-11-29 03:20:19", "completed": "2026-11-29 03:21:25", "elapsed_seconds": 66},
+      {"job_name": "hantaan-gc-a5-rfdiffusion-8", "job_status": "Complete", "created": "2026-11-29 02:52:37", "started": "2026-11-29 03:20:11", "completed": "2026-11-29 03:21:16", "elapsed_seconds": 65},
+      {"job_name": "hantaan-gc-a5-rfdiffusion-9", "job_status": "Complete", "created": "2026-11-29 02:52:37", "started": "2026-11-29 03:20:21", "completed": "2026-11-29 03:21:44", "elapsed_seconds": 83}
+    ],
+    "child_summary": {
+      "reported_complete": 10,
+      "reported_running": 0,
+      "reported_stopped": 0,
+      "earliest_started": "2026-11-29 03:17:52",
+      "latest_completed": "2026-11-29 03:24:26",
+      "parent_started_to_earliest_child_started_seconds": 1054,
+      "earliest_child_started_to_latest_child_completed_seconds": 394,
+      "minimum_child_elapsed_seconds": 65,
+      "maximum_child_elapsed_seconds": 108,
+      "mean_child_elapsed_seconds": 78.0,
+      "sum_child_elapsed_seconds": 780
+    }
+  },
+  "estimate_reconciliation": {
+    "source": "Fresh read-only Tamarind MCP estimateTime call against the current local payload",
+    "historical_boundary": "No immutable pre-submission RFdiffusion estimate record was located in the repository. This is a same-payload morning reference estimate, not proof of what was reported before execution.",
+    "provider_num_jobs": 10,
+    "provider_per_job_runtime_seconds": 600,
+    "provider_per_job_runtime_human": "10 min",
+    "provider_tier": "Free",
+    "provider_note": "weightedHours (compute-hour cost) is available to Premium users.",
+    "aggregate_estimated_child_seconds": 6000,
+    "aggregate_actual_child_status_interval_seconds": 780,
+    "aggregate_estimate_minus_actual_seconds": 5220,
+    "actual_mean_estimate_difference_seconds": -522,
+    "actual_mean_as_fraction_of_estimate": 0.13,
+    "comparison_boundary": "The 600-second estimate is per child. Do not compare it directly with 1448-second parent batch execution. Status intervals are not billed GPU/weighted hours or measured utilization."
+  },
+  "compute_accounting_boundary": {
+    "biological_child_jobs_reported": 10,
+    "batch_parent_rows_reported": 1,
+    "weighted_compute_hours_actual": null,
+    "billed_cost_actual": null,
+    "gpu_type_or_utilization_actual": null,
+    "reason": "The provider job rows contain status/timing fields but no actual billing or GPU telemetry; the estimate response says weightedHours is Premium-only."
+  },
+  "remote_output_metadata": {
+    "source": "Tamarind MCP listJobFiles and a one-byte Range GET for object headers only",
+    "provider_listed_file_count": 160,
+    "provider_listed_uncompressed_bytes": 234193632,
+    "main_archive": {
+      "range_http_status": 206,
+      "content_range": "bytes 0-0/3094307",
+      "object_size_bytes": 3094307,
+      "last_modified": "Sun, 29 Nov 2026 03:24:53 GMT",
+      "etag": "4d049adc099cd2dfb040407a82712518",
+      "head_status": 403,
+      "note": "HEAD was rejected; a one-byte range request retrieved metadata without opening biological entries."
+    }
+  },
+  "local_preservation": {
+    "root": "C:\\Users\\Don\\biohack\\Biohack",
+    "archives": [
+      {
+        "name": "result-hantaan-gc-a5-rfdiffusion.zip",
+        "size_bytes": 22,
+        "modified_at_utc": "2026-11-29T08:05:21.456431700Z",
+        "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+        "zip_opened": true,
+        "entry_count": 0,
+        "first_bad_entry": null,
+        "matches_remote_main_archive_size": false,
+        "unchanged_copy_of_remote_main_archive": false
+      },
+      {
+        "name": "result-hantaan-gc-a5-rfdiffusion-pdbs.zip",
+        "size_bytes": 22,
+        "modified_at_utc": "2026-11-29T08:05:09.543296400Z",
+        "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+        "zip_opened": true,
+        "entry_count": 0,
+        "first_bad_entry": null,
+        "remote_pdb_archive_checked": false,
+        "suitable_as_populated_result_archive": false
+      }
+    ],
+    "extracted_tree_path_size_comparison": {
+      "local_paths_present": 120,
+      "local_paths_with_matching_remote_size": 120,
+      "local_paths_missing": 40,
+      "local_paths_with_size_mismatch": 0,
+      "present_by_extension": {".csv": 20, ".fasta": 10, ".json": 10, ".log": 10, ".parquet": 20, ".pdb": 50},
+      "missing_by_extension": {".pdb": 30, ".trb": 10},
+      "contents_opened": false,
+      "boundary": "Path/size consistency only. No byte-level provenance or scientific validation is established. Additional local files outside the provider listing were not inventoried as candidates."
+    }
+  },
+  "scientific_status": {
+    "software_execution": "PROVIDER_REPORTED_COMPLETE",
+    "local_archive_preservation": "FAILED_INCOMPLETE",
+    "scientific_validation": "UNVERIFIED_MANUAL_REVIEW_REQUIRED",
+    "binding_established": false,
+    "expression_established": false,
+    "experimental_suitability_established": false
+  }
+}

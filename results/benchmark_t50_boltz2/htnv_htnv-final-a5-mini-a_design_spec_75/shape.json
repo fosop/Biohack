@@ -1,0 +1,16 @@
+{
+  "status": "ok",
+  "design_id": "htnv_htnv-final-a5-mini-a_design_spec_75",
+  "created_at": "2026-11-29T11:32:37.847794+00:00",
+  "shape_complementarity": 0.43433360755443573,
+  "interface_dG": 331.59381695386696,
+  "interface_dSASA": 1690.0171383692232,
+  "interface_packstat": 0.604545935261968,
+  "interface_hbonds": 3,
+  "interface": "A_B (interface_jump=1)",
+  "interface_jump": 1,
+  "rosetta_package": "2026.29+releasequarterly.80a0635615",
+  "structure_sha256": "373e66f4d6719f95223b3928e8150c488f90a37e61d3b17645f2173817dc88ae",
+  "pdb_sha256": "b747df20e54420b07d26a7914dcfe162fcfbcb625bf874ff42c4aca5d0ae8568",
+  "rosetta_log": "PyRosetta InterfaceAnalyzerMover; fa_scorefxn; pack_separated=true"
+}

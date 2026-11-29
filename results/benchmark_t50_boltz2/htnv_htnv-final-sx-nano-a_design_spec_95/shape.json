@@ -1,0 +1,16 @@
+{
+  "status": "ok",
+  "design_id": "htnv_htnv-final-sx-nano-a_design_spec_95",
+  "created_at": "2026-11-29T11:33:16.414763+00:00",
+  "shape_complementarity": 0.47658731043338776,
+  "interface_dG": 189.38759374171715,
+  "interface_dSASA": 1030.125190360685,
+  "interface_packstat": 0.6492214421910456,
+  "interface_hbonds": 1,
+  "interface": "A_B (interface_jump=1)",
+  "interface_jump": 1,
+  "rosetta_package": "2026.29+releasequarterly.80a0635615",
+  "structure_sha256": "3c031e1d5ef3e29e65d0f3b6133cb9491f530a4e403bf737fdc8dbc65e8a7450",
+  "pdb_sha256": "8148a517d5b5400f2859407f24a7769a6e0097bb57a7ce10f0d18dfea83f4a22",
+  "rosetta_log": "PyRosetta InterfaceAnalyzerMover; fa_scorefxn; pack_separated=true"
+}

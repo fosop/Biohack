@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "design_id": "a5_d02_n0",
+  "scRMSD": 16.0949936954057,
+  "definition": "C-alpha RMSD after optimal superposition of source RFdiffusion binder chain A and Boltz binder chain B",
+  "source_backbone_sha256": "5c34b24ef2d7645d14a44d4eb4a0442c3a452ceca8870585c30e239fa646174e"
+}

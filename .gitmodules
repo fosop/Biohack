@@ -1,0 +1,6 @@
+[submodule "external/competition_metrics"]
+	path = external/competition_metrics
+	url = https://github.com/adaptyvbio/competition_metrics.git
+[submodule "external/nipah_ipsae_pipeline"]
+	path = external/nipah_ipsae_pipeline
+	url = https://github.com/adaptyvbio/nipah_ipsae_pipeline.git

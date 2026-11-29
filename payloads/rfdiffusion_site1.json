@@ -1,0 +1,15 @@
+{
+  "jobName": "hantaan-gc-rfd-site1",
+  "type": "rfdiffusion",
+  "settings": {
+    "task": "Binder Design",
+    "pdbFile": "target_5ljy_chainA.pdb",
+    "targetChains": ["A"],
+    "binderLength": "70-100",
+    "binderHotspots": {
+      "A": "271,272,274,275"
+    },
+    "numDesigns": 10,
+    "verify": true
+  }
+}

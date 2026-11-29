@@ -1,0 +1,6 @@
+
+Chn1,Chn2,PAE,Dist,Type,ipSAE,ipSAE_d0chn,ipSAE_d0dom,ipTM_af,ipTM_d0chn,pDockQ,pDockQ2,LIS,n0res,n0chn,n0dom,d0res,d0chn,d0dom,nres1,nres2,dist1,dist2,Model
+A,B,15,15,asym,0.032977,0.249116,0.128919,0.219,0.215963,0.0930,0.0189,0.0160,56,470,192,2.48,7.74,5.16,135,57,28,44,C:\Users\Don\ForgeFold Labs\Biohack\results\additional_rfd_boltz2_qc\site3_d02_n1\site3_d02_n1_model_0
+B,A,15,15,asym,0.032172,0.288883,0.120591,0.396,0.125083,0.0930,0.0231,0.0428,49,470,145,2.22,7.74,4.48,96,49,58,33,C:\Users\Don\ForgeFold Labs\Biohack\results\additional_rfd_boltz2_qc\site3_d02_n1\site3_d02_n1_model_0
+A,B,15,15,max,0.032977,0.288883,0.128919,0.396,0.215963,0.0930,0.0231,0.0294,56,470,192,2.48,7.74,5.16,135,96,33,58,C:\Users\Don\ForgeFold Labs\Biohack\results\additional_rfd_boltz2_qc\site3_d02_n1\site3_d02_n1_model_0
+

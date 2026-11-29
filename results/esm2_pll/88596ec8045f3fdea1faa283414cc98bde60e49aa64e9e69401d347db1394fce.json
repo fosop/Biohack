@@ -1,0 +1,13 @@
+{
+  "status": "ok",
+  "name": "hantaan-gc-a5-rfdiffusion-2_design0_n0",
+  "cohort": "original_a5_20",
+  "batch": "hantaan-gc-a5-rfdiffusion",
+  "sequence_sha256": "88596ec8045f3fdea1faa283414cc98bde60e49aa64e9e69401d347db1394fce",
+  "length": 105,
+  "pll_sum": -135.77588679268956,
+  "pll_normalized": -1.2931036837399006,
+  "model": "esm2_t33_650M_UR50D",
+  "definition": "Mean true-token log probability after independently masking each residue",
+  "torch_version": "2.15.0+cu132"
+}

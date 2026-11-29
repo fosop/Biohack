@@ -1,0 +1,65 @@
+{
+  "status": "ok",
+  "name": "htnv_top50/htnv-site3-s3-nano-a/design_spec_59",
+  "batch": "HTNV_top50_designs",
+  "design_id": "htnv_htnv-site3-s3-nano-a_design_spec_59",
+  "site": "Site3",
+  "job": "htnv-site3-s3-nano-a",
+  "native_composite_score": 0.4486,
+  "native_rank": 27,
+  "model": "boltz2",
+  "model_package": "2.2.1",
+  "binder_sequence_sha256": "1a8812f0550b80ddbec0309faffa82bc75be8e778e8a754a792c2ab36184ceb4",
+  "binder_length": 123,
+  "ipSAE_min": 0.0,
+  "ipSAE_A_B": 0.0,
+  "ipSAE_B_A": 0.0161,
+  "pTM": 0.7228612303733826,
+  "ipTM": 0.3673325181007385,
+  "pLDDT": 0.8934253059642415,
+  "binder_pLDDT_within_complex": 0.859220404935077,
+  "interface_pLDDT_model": 0.8291025757789612,
+  "PAE_interaction": 11.95371403095178,
+  "shape_complementarity": 0.5485384464263916,
+  "rosetta": {
+    "status": "ok",
+    "design_id": "htnv_htnv-site3-s3-nano-a_design_spec_59",
+    "created_at": "2026-11-29T11:32:53.843569+00:00",
+    "shape_complementarity": 0.5485384464263916,
+    "interface_dG": 260.2849313812461,
+    "interface_dSASA": 1280.6892576891973,
+    "interface_packstat": 0.6992420964664253,
+    "interface_hbonds": 2,
+    "interface": "A_B (interface_jump=1)",
+    "interface_jump": 1,
+    "rosetta_package": "2026.29+releasequarterly.80a0635615",
+    "structure_sha256": "e631928e34c8418ca238f7b31b2dcd7cd2c36ace399e6f3008024ed26060f4ca",
+    "pdb_sha256": "88fc47b6275a4adfff60eb234b8c4f51a0696c061740caa748af44449ddc9ced",
+    "rosetta_log": "PyRosetta InterfaceAnalyzerMover; fa_scorefxn; pack_separated=true"
+  },
+  "files": {
+    "pae": {
+      "path": "pae_htnv_htnv-site3-s3-nano-a_design_spec_59_model_0.npz",
+      "sha256": "aa9a084831a7922b3378032a607827803ed99195324d321737cbecc29e084f3d"
+    },
+    "plddt": {
+      "path": "plddt_htnv_htnv-site3-s3-nano-a_design_spec_59_model_0.npz",
+      "sha256": "eb663a3ef4b40b6bd656ca00946fee98d461f72e4b1faf978b4d714ed3401ae2"
+    },
+    "confidence": {
+      "path": "confidence_htnv_htnv-site3-s3-nano-a_design_spec_59_model_0.json",
+      "sha256": "0df82059b9d7ef684fa9d7fb04ec79a9577cef7e13e6e8dc354a773e550c24ff"
+    },
+    "structure": {
+      "path": "htnv_htnv-site3-s3-nano-a_design_spec_59_model_0.cif",
+      "sha256": "e631928e34c8418ca238f7b31b2dcd7cd2c36ace399e6f3008024ed26060f4ca"
+    }
+  },
+  "input_provenance": {
+    "source_mpnn_csv": "C:\\Users\\Don\\biohack\\Biohack\\HTNV_top50_designs.csv",
+    "source_mpnn_sha256": "f4845e0b3fcb13f2841caf6b630bec791589cb3cf00642e8b4e1de60fc3932b5",
+    "target_sequence_sha256": "9fadce74aa6b026b681ce72498dd3fd57d70d5f21db1b5eec346b0ce27be7b62",
+    "native_composite_score": 0.4486,
+    "native_rank": 27
+  }
+}

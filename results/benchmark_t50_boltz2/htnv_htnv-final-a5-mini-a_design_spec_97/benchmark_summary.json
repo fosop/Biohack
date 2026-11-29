@@ -1,0 +1,65 @@
+{
+  "status": "ok",
+  "name": "htnv_top50/htnv-final-a5-mini-a/design_spec_97",
+  "batch": "HTNV_top50_designs",
+  "design_id": "htnv_htnv-final-a5-mini-a_design_spec_97",
+  "site": "A5",
+  "job": "htnv-final-a5-mini-a",
+  "native_composite_score": 0.5632,
+  "native_rank": 8,
+  "model": "boltz2",
+  "model_package": "2.2.1",
+  "binder_sequence_sha256": "941043b44c286bbe37e38b26144704c03cf4c9c28e923a6440f3afbb2322c6e8",
+  "binder_length": 115,
+  "ipSAE_min": 0.0,
+  "ipSAE_A_B": 0.0,
+  "ipSAE_B_A": 0.0,
+  "pTM": 0.6920122504234314,
+  "ipTM": 0.2336660474538803,
+  "pLDDT": 0.8887262344360352,
+  "binder_pLDDT_within_complex": 0.8859489575676296,
+  "interface_pLDDT_model": 0.8353533744812012,
+  "PAE_interaction": 13.201602058150039,
+  "shape_complementarity": 0.5911118388175964,
+  "rosetta": {
+    "status": "ok",
+    "design_id": "htnv_htnv-final-a5-mini-a_design_spec_97",
+    "created_at": "2026-11-29T11:32:30.237114+00:00",
+    "shape_complementarity": 0.5911118388175964,
+    "interface_dG": 161.83384322280438,
+    "interface_dSASA": 1194.7998598693043,
+    "interface_packstat": 0.711237417899234,
+    "interface_hbonds": 0,
+    "interface": "A_B (interface_jump=1)",
+    "interface_jump": 1,
+    "rosetta_package": "2026.29+releasequarterly.80a0635615",
+    "structure_sha256": "aae9ee4266a2dd981effd5a836813802b184e00026769045f2487542e5adc4fe",
+    "pdb_sha256": "298f9e4c4182bf12663fa6edec981d203cc3661b71451b0f53b806ff1b7acb36",
+    "rosetta_log": "PyRosetta InterfaceAnalyzerMover; fa_scorefxn; pack_separated=true"
+  },
+  "files": {
+    "pae": {
+      "path": "pae_htnv_htnv-final-a5-mini-a_design_spec_97_model_0.npz",
+      "sha256": "145beca65a3a939dfb337f8feb76c468d4dde8b99de71b99dfa027c776e9ab38"
+    },
+    "plddt": {
+      "path": "plddt_htnv_htnv-final-a5-mini-a_design_spec_97_model_0.npz",
+      "sha256": "d5b761c2c36c18d49a54ca2697835dcf6b6ac3b7835ad6fe065ebeb0fb986e93"
+    },
+    "confidence": {
+      "path": "confidence_htnv_htnv-final-a5-mini-a_design_spec_97_model_0.json",
+      "sha256": "445e00701346643ce298544124fe62656b83ac89bd1ad21bb22062afa0ec9590"
+    },
+    "structure": {
+      "path": "htnv_htnv-final-a5-mini-a_design_spec_97_model_0.cif",
+      "sha256": "aae9ee4266a2dd981effd5a836813802b184e00026769045f2487542e5adc4fe"
+    }
+  },
+  "input_provenance": {
+    "source_mpnn_csv": "C:\\Users\\Don\\biohack\\Biohack\\HTNV_top50_designs.csv",
+    "source_mpnn_sha256": "f4845e0b3fcb13f2841caf6b630bec791589cb3cf00642e8b4e1de60fc3932b5",
+    "target_sequence_sha256": "9fadce74aa6b026b681ce72498dd3fd57d70d5f21db1b5eec346b0ce27be7b62",
+    "native_composite_score": 0.5632,
+    "native_rank": 8
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "jobName": "hantaan-gc-rfd-trimer",
+  "type": "rfdiffusion",
+  "settings": {
+    "task": "Binder Design",
+    "pdbFile": "target_5ljz_trimer.pdb",
+    "targetChains": ["A"],
+    "binderLength": "70-120",
+    "binderHotspots": {
+      "A": "115,120,125,130,135,140"
+    },
+    "numDesigns": 10,
+    "verify": true
+  }
+}

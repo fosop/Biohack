@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "cohort_size": 50,
+  "completed_designs": 50,
+  "missing_designs": [],
+  "interpretation": "New Boltz2 predictions using the same settings as the local 80-candidate cohort; not recovery of native HTNV scores"
+}

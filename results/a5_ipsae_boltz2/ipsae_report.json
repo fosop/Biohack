@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "created_at": "2026-11-29T09:03:50.503716+00:00",
+  "source_scores_csv": "C:\\Users\\Don\\biohack\\Biohack\\hantaan-gc-a5-rfdiffusion-scores.csv",
+  "source_scores_sha256": "74dba55b6ada7bca65bcc95d1982048f08a68138327429f06b8df01e4082b00a",
+  "cohort_size": 20,
+  "completed_designs": 20,
+  "missing_designs": [],
+  "ipSAE_min_pass_count_strict_0_61": 1,
+  "model": "boltz2",
+  "model_package_version": "2.2.1",
+  "msa_server": "https://api.colabfold.com",
+  "diffusion_samples": 1,
+  "seed": 42,
+  "pae_cutoff": 15,
+  "distance_cutoff": 15,
+  "reference_commit": "80e0d569ee4838d10ae27a2ba6b8d8fdd1e1d865",
+  "reference_script_sha256": "3eefd1ebc74e46aacbc221c04b6e94eaea8fd7748cd266cd266c09e976f0b246",
+  "interpretation_limits": [
+    "These are new Boltz2 predictions, not recovered Tamarind AlphaFold metrics.",
+    "ipSAE_min is the minimum of the A->B and B->A reference ipSAE values.",
+    "Model confidence does not establish binding, expression, tissue penetration, or experimental suitability."
+  ]
+}

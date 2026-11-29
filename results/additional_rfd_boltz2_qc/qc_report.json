@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "created_at": "2026-11-29T10:36:34.186461+00:00",
+  "cohort_size": 60,
+  "completed_designs": 60,
+  "missing_designs": [],
+  "by_batch": {
+    "hantaan-gc-rfd-a5-short": {
+      "completed": 20,
+      "ipSAE_min>0.61": 0,
+      "pTM>0.70": 20,
+      "scRMSD<2.0": 8,
+      "shape_complementarity>0.50": 15
+    },
+    "hantaan-gc-rfd-site1": {
+      "completed": 20,
+      "ipSAE_min>0.61": 0,
+      "pTM>0.70": 9,
+      "scRMSD<2.0": 10,
+      "shape_complementarity>0.50": 12
+    },
+    "hantaan-gc-rfd-site3": {
+      "completed": 20,
+      "ipSAE_min>0.61": 0,
+      "pTM>0.70": 6,
+      "scRMSD<2.0": 8,
+      "shape_complementarity>0.50": 14
+    }
+  },
+  "model": "boltz2",
+  "model_package_version": "2.2.1",
+  "reference_commit": "80e0d569ee4838d10ae27a2ba6b8d8fdd1e1d865",
+  "reference_script_sha256": "3eefd1ebc74e46aacbc221c04b6e94eaea8fd7748cd266cd266c09e976f0b246",
+  "interpretation_limits": [
+    "These are new Boltz2 predictions, not recovered Tamarind AlphaFold metrics.",
+    "scRMSD compares original RFdiffusion binder chain A with Boltz binder chain B.",
+    "Shape complementarity uses PyRosetta InterfaceAnalyzerMover on the Boltz complex.",
+    "Computational metrics do not establish binding, expression, or experimental suitability."
+  ]
+}

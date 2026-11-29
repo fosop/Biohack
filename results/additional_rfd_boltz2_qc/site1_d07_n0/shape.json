@@ -1,0 +1,16 @@
+{
+  "status": "ok",
+  "design_id": "site1_d07_n0",
+  "created_at": "2026-11-29T10:35:51.309641+00:00",
+  "shape_complementarity": 0.43348217010498047,
+  "interface_dG": 129.32678386856026,
+  "interface_dSASA": 1075.1360139176518,
+  "interface_packstat": 0.5760710350023338,
+  "interface_hbonds": 1,
+  "interface": "A_B (interface_jump=1)",
+  "interface_jump": 1,
+  "rosetta_package": "2026.29+releasequarterly.80a0635615",
+  "structure_sha256": "2a0b30c283d26375808f84d119b0952c740bc4de3288e0137edf65b1cb961c69",
+  "pdb_sha256": "0ffe072e1e74263f4b0aaf55105d3a91ddea12bef2dac47f346e57e6a233c471",
+  "rosetta_log": "PyRosetta InterfaceAnalyzerMover; fa_scorefxn; pack_separated=true"
+}

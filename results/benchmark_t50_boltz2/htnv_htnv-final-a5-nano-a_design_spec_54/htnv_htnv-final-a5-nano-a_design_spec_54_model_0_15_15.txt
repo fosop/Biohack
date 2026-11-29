@@ -1,0 +1,6 @@
+
+Chn1,Chn2,PAE,Dist,Type,ipSAE,ipSAE_d0chn,ipSAE_d0dom,ipTM_af,ipTM_d0chn,pDockQ,pDockQ2,LIS,n0res,n0chn,n0dom,d0res,d0chn,d0dom,nres1,nres2,dist1,dist2,Model
+A,B,15,15,asym,0.000000,0.000000,0.000000,0.235,0.135265,0.2093,0.0111,0.0000,0,507,0,1.04,7.99,1.04,0,0,0,0,C:\Users\Don\ForgeFold Labs\Biohack\results\benchmark_t50_boltz2\htnv_htnv-final-a5-nano-a_design_spec_54\htnv_htnv-final-a5-nano-a_design_spec_54_model_0
+B,A,15,15,asym,0.000000,0.000000,0.000000,0.300,0.116324,0.2093,0.0120,0.0000,36,507,0,1.62,7.99,1.04,0,0,0,0,C:\Users\Don\ForgeFold Labs\Biohack\results\benchmark_t50_boltz2\htnv_htnv-final-a5-nano-a_design_spec_54\htnv_htnv-final-a5-nano-a_design_spec_54_model_0
+A,B,15,15,max,0.000000,0.000000,0.000000,0.300,0.135265,0.2093,0.0120,0.0000,36,507,0,1.62,7.99,1.04,0,0,0,0,C:\Users\Don\ForgeFold Labs\Biohack\results\benchmark_t50_boltz2\htnv_htnv-final-a5-nano-a_design_spec_54\htnv_htnv-final-a5-nano-a_design_spec_54_model_0
+

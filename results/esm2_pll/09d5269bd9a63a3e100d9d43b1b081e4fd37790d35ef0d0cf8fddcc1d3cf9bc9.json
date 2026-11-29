@@ -1,0 +1,13 @@
+{
+  "status": "ok",
+  "name": "htnv_top50/htnv-site3-s3-nano-a/design_spec_67",
+  "cohort": "HTNV_top50_designs",
+  "batch": "htnv-site3-s3-nano-a",
+  "sequence_sha256": "09d5269bd9a63a3e100d9d43b1b081e4fd37790d35ef0d0cf8fddcc1d3cf9bc9",
+  "length": 122,
+  "pll_sum": -164.40857657743618,
+  "pll_normalized": -1.347611283421608,
+  "model": "esm2_t33_650M_UR50D",
+  "definition": "Mean true-token log probability after independently masking each residue",
+  "torch_version": "2.15.0+cu132"
+}

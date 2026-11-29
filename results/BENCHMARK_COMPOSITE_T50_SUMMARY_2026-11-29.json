@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "formula": "0.30*pLDDT + 0.20*ipTM + 0.20*(1-PAE_interaction/20) + 0.15*shape_complementarity + 0.15*esm2_pll_normalized",
+  "cohort_size": 130,
+  "t50_size": 50,
+  "t50_composite_threshold": 0.26842364916096306,
+  "t50_by_cohort": {
+    "HTNV_top50_designs": 21,
+    "additional_rfd_60": 23,
+    "original_a5_20": 6
+  },
+  "local_original_a5_in_t50": 6,
+  "local_additional_rfd_in_t50": 23,
+  "current_top50_retained": 21,
+  "strict_ipSAE_passes_all_130": 1,
+  "full_sequential_filter_evaluable": 80,
+  "limitation": "This is the official standard composite ranking, not a complete sequential-filter or experimental validation. Current-Top50 scRMSD and other full-QC inputs remain unassessed."
+}

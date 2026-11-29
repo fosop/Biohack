@@ -1,0 +1,6 @@
+
+Chn1,Chn2,PAE,Dist,Type,ipSAE,ipSAE_d0chn,ipSAE_d0dom,ipTM_af,ipTM_d0chn,pDockQ,pDockQ2,LIS,n0res,n0chn,n0dom,d0res,d0chn,d0dom,nres1,nres2,dist1,dist2,Model
+A,B,15,15,asym,0.363164,0.710173,0.672389,0.536,0.710173,0.4017,0.4886,0.4204,103,477,387,3.72,7.79,7.12,284,103,60,57,C:\Users\Don\ForgeFold Labs\Biohack\results\benchmark_t50_boltz2\htnv_htnv-final-sx-mini-a_design_spec_99\htnv_htnv-final-sx-mini-a_design_spec_99_model_0
+B,A,15,15,asym,0.371549,0.480906,0.431462,0.833,0.382778,0.4017,0.4240,0.3327,260,477,362,5.96,7.79,6.91,102,260,56,60,C:\Users\Don\ForgeFold Labs\Biohack\results\benchmark_t50_boltz2\htnv_htnv-final-sx-mini-a_design_spec_99\htnv_htnv-final-sx-mini-a_design_spec_99_model_0
+A,B,15,15,max,0.371549,0.710173,0.672389,0.833,0.710173,0.4017,0.4886,0.3765,260,477,387,5.96,7.79,7.12,284,103,60,57,C:\Users\Don\ForgeFold Labs\Biohack\results\benchmark_t50_boltz2\htnv_htnv-final-sx-mini-a_design_spec_99\htnv_htnv-final-sx-mini-a_design_spec_99_model_0
+

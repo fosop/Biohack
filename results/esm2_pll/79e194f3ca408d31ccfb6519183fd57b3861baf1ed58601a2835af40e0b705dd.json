@@ -1,0 +1,13 @@
+{
+  "status": "ok",
+  "name": "htnv_top50/htnv-final-a5-mini-a/design_spec_75",
+  "cohort": "HTNV_top50_designs",
+  "batch": "htnv-final-a5-mini-a",
+  "sequence_sha256": "79e194f3ca408d31ccfb6519183fd57b3861baf1ed58601a2835af40e0b705dd",
+  "length": 110,
+  "pll_sum": -201.68216509651393,
+  "pll_normalized": -1.8334742281501266,
+  "model": "esm2_t33_650M_UR50D",
+  "definition": "Mean true-token log probability after independently masking each residue",
+  "torch_version": "2.15.0+cu132"
+}

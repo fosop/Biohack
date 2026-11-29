@@ -22,3 +22,10 @@
 ## Scientific-boundary rule
 
 Target structure preparation and epitope selection are scientific decisions made by the user's team. Do not fill those in unless the user explicitly provides them.
+
+## Diversity pipeline verification
+
+- Run static checks with `python -m ruff check modal_diversity.py` and `python -m py_compile modal_diversity.py`.
+- The local `biohack-diversity:local` Docker image contains Python 3.11, the pinned scientific dependencies, Modal SDK, and Foldseek `10-941cd33`. With Docker Desktop running, execute the real five-PDB test from PowerShell using `docker run --rm --mount "type=bind,source=$((Get-Location).Path),target=/work" biohack-diversity:local`.
+- The equivalent Modal integration test is `modal run modal_diversity.py::app.self_test`; it runs real Foldseek, not a structural mock.
+- Foldseek 10 `easy-cluster` writes `<prefix>_cluster.tsv`; older documentation may describe `<prefix>_clu.tsv`. The diversity parser accepts both.

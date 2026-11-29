@@ -1,0 +1,146 @@
+{
+  "created_at_utc": "2026-11-29T01:24:37.251571Z",
+  "scope": "Non-sensitive engineering evidence hashes only. No molecular sequences, structures, candidate-level result rows, credentials, or conversation transcripts are included.",
+  "entries": [
+    {
+      "path": "docs/DEVIN_PRIMARY_EVIDENCE_RECOVERY.md",
+      "sha256": "861cc5f1caf4d7efc25097733b72e2cfef9e4cb83c1a203082d45172e667105f",
+      "bytes": 37504,
+      "mtime_utc": "2026-11-29T01:24:25.725199Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": "docs/COGNITION_BOUNTY_SUBMISSION.md",
+      "sha256": "fa9fc8a2937622e5f7f859db32d74b68b80f83634bedfeaf6ce254a6c3e2abba",
+      "bytes": 21147,
+      "mtime_utc": "2026-11-29T01:02:33.642180Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": "docs/COGNITION_BOUNTY_SUBMISSION_CHANGELOG.md",
+      "sha256": "f417e904a1eb1b14eb3b5fb4342c97ed689f26970d06be49510cb0460bc927f2",
+      "bytes": 4441,
+      "mtime_utc": "2026-11-29T01:02:35.588627Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": "MODAL_PRIZE_SUMMARY.md",
+      "sha256": "66921f2820c72f227b86e5e23e39ae547c9322046845c695596e8a45c332e08b",
+      "bytes": 1581,
+      "mtime_utc": "2026-11-29T00:58:15.388993Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": "external/README_INTEGRATION.md",
+      "sha256": "38438c170740be85937534d1752a26aebbaba1cfecd9b430ebf540a2434cfcde",
+      "bytes": 16988,
+      "mtime_utc": "2026-11-29T00:22:33.483396Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": "modal_eval.py",
+      "sha256": "21a624c8fed20a8f6ae6c2a91863c3c05d13f79df134ee2007a06580b041ee45",
+      "bytes": 69400,
+      "mtime_utc": "2026-11-29T00:58:11.233169Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": "modal_diversity.py",
+      "sha256": "db961ba55e9c07245818804455acfb6749d0c38cf216d7e6b25f3de0cd49327f",
+      "bytes": 66100,
+      "mtime_utc": "2026-11-28T21:13:39.658930Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": "modal_orchestrator.py",
+      "sha256": "5c909f2d2f996383306140ff11097ba306c6592a68f87fe6317725ead6e62290",
+      "bytes": 25822,
+      "mtime_utc": "2026-11-28T21:57:36.849746Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": "external/audit_qc.py",
+      "sha256": "285144530e1db52685ee9ce124c15bdeff6c90f3eaf134fd52568ee87b42af55",
+      "bytes": 39265,
+      "mtime_utc": "2026-11-29T00:21:56.960369Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": "results/site1_trajectories_eval/modal_eval_summary.json",
+      "sha256": "d867cda3c2eca3d9515fc50a6d2e1326f4bcb551ffa1655e05918a6711eab2f7",
+      "bytes": 32903,
+      "mtime_utc": "2026-11-29T00:21:47.653174Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": "results/site1_trajectories_diversity/diversity_summary.json",
+      "sha256": "48f5879f7567462e17972c9c24aa6af78ae06194f381fe53726257c9b063ad08",
+      "bytes": 2871,
+      "mtime_utc": "2026-11-29T00:22:24.545987Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": "results/site1_trajectory_failure_summary.json",
+      "sha256": "1ae51f2d1820e15ca3c3a57eb9c15097e22c5752c324362cc1d3c9cd1cc77f7d",
+      "bytes": 110566,
+      "mtime_utc": "2026-11-29T00:24:04.436155Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": "results/modal_eval_synthetic/modal_eval_summary.json",
+      "sha256": "823d95378de9b185bbc1626209ecac687856edcbad0fa1979a322bec235dd550",
+      "bytes": 7213,
+      "mtime_utc": "2026-11-28T21:11:27.018460Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": "external/audit_results.json",
+      "sha256": "0b9afd3ac2829c98475663574f818b59318552e2806112f7cfa54066bed10777",
+      "bytes": 26454,
+      "mtime_utc": "2026-11-29T00:21:59.245280Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": "results/provenance.jsonl",
+      "sha256": "f5cb496696f0192fe7a7c9e4563f312ae345bbe95bd0e326d1ac95cdcd60c4d1",
+      "bytes": 7625,
+      "mtime_utc": "2026-11-28T18:01:20.015501Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": "results/site1_trajectories/download_manifest.json",
+      "sha256": "06a68fb6bfdebd1f14987b7196c2b36dc8310ed140de5b256bbb075f23fc42f5",
+      "bytes": 27210,
+      "mtime_utc": "2026-11-29T00:19:16.172440Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": "results/site3_trajectories/download_manifest.json",
+      "sha256": "0a692cea1e742b1a33422e408495ceb5484ba3d30a2052ce92e0512de0a562ba",
+      "bytes": 21647,
+      "mtime_utc": "2026-11-29T00:57:30.873700Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": "test_novelty_sidecar.py",
+      "sha256": "a835f5753325efdd0e46162f502aa6eb6babbff8329d4649ad1afff3b0ca36fc",
+      "bytes": 4529,
+      "mtime_utc": "2026-11-28T20:25:07.081709Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": "test_score_patch_contacts.py",
+      "sha256": "c8be1ee3f69adfa86863e2f9d75e378ba0f3503e952b9a1f70913cab29fc4b7c",
+      "bytes": 11107,
+      "mtime_utc": "2026-11-28T20:03:40.445946Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    },
+    {
+      "path": ".pytest_cache/v/cache/nodeids",
+      "sha256": "0964e1deee706725da86dca866b68a664ad4d35c28382caa9faa4ddddc36c0f5",
+      "bytes": 2135,
+      "mtime_utc": "2026-11-28T21:11:38.887254Z",
+      "redaction_note": "hash/metadata only; file content not included in the proposed redacted sponsor package"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "ok",
+  "name": "hantaan-gc-rfd-site1-8_design0_n0",
+  "cohort": "additional_rfd_60",
+  "batch": "hantaan-gc-rfd-site1",
+  "sequence_sha256": "ead636866e26089916f8057dd6c578f097a0b6d13d6379f9153f6b5a717c2cc3",
+  "length": 84,
+  "pll_sum": -157.2519500553608,
+  "pll_normalized": -1.872047024468581,
+  "model": "esm2_t33_650M_UR50D",
+  "definition": "Mean true-token log probability after independently masking each residue",
+  "torch_version": "2.15.0+cu132"
+}
